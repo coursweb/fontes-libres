@@ -1428,6 +1428,72 @@
      "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/zillaslab/ZillaSlab-BoldItalic.ttf"
     }
    ]
+  },
+  {
+   "nom": "Basteleur",
+   "classement": "6_Exp",
+   "empattement": "autre",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Moonlight",
+     "poids": 300,
+     "italique": false,
+     "fichier": "fonts/Basteleur/fonts/webfonts/Basteleur-Moonlight.woff2"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "fonts/Basteleur/fonts/webfonts/Basteleur-Bold.woff2"
+    }
+   ]
+  },
+  {
+   "nom": "Compagnon",
+   "classement": null,
+   "empattement": "autre",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Light",
+     "poids": 300,
+     "italique": false,
+     "fichier": "fonts/Compagnon/fonts/webfonts/Compagnon-Light.woff2"
+    },
+    {
+     "nom": "Roman",
+     "poids": 400,
+     "italique": false,
+     "fichier": "fonts/Compagnon/fonts/webfonts/Compagnon-Roman.woff2"
+    },
+    {
+     "nom": "Medium",
+     "poids": 500,
+     "italique": false,
+     "fichier": "fonts/Compagnon/fonts/webfonts/Compagnon-Medium.woff2"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "fonts/Compagnon/fonts/webfonts/Compagnon-Bold.woff2"
+    },
+    {
+     "nom": "Light Italic",
+     "poids": 300,
+     "italique": true,
+     "fichier": "fonts/Compagnon/fonts/Compagnon-LightItalic.otf"
+    },
+    {
+     "nom": "Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "fonts/Compagnon/fonts/webfonts/Compagnon-Italic.woff2"
+    }
+   ]
   }
  ]
 }
