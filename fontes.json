@@ -1,0 +1,1433 @@
+{
+ "source": "Fontes Libres MS",
+ "racine": "",
+ "fontes": [
+  {
+   "nom": "Anybody",
+   "classement": "5.1_Sans_Grotesques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/anybody/Anybody%5Bwdth%2Cwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wdth",
+       "min": 50.0,
+       "max": 150.0,
+       "defaut": 100
+      },
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/anybody/Anybody-Italic%5Bwdth%2Cwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wdth",
+       "min": 50.0,
+       "max": 150.0,
+       "defaut": 100
+      },
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Barlow",
+   "classement": "5.1_Sans_Grotesques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Thin",
+     "poids": 100,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-Thin.ttf"
+    },
+    {
+     "nom": "ExtraLight",
+     "poids": 200,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-ExtraLight.ttf"
+    },
+    {
+     "nom": "Light",
+     "poids": 300,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-Light.ttf"
+    },
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-Regular.ttf"
+    },
+    {
+     "nom": "Medium",
+     "poids": 500,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-Medium.ttf"
+    },
+    {
+     "nom": "SemiBold",
+     "poids": 600,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-SemiBold.ttf"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-Bold.ttf"
+    },
+    {
+     "nom": "ExtraBold",
+     "poids": 800,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-ExtraBold.ttf"
+    },
+    {
+     "nom": "Black",
+     "poids": 900,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-Black.ttf"
+    },
+    {
+     "nom": "Thin Italic",
+     "poids": 100,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-ThinItalic.ttf"
+    },
+    {
+     "nom": "ExtraLight Italic",
+     "poids": 200,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-ExtraLightItalic.ttf"
+    },
+    {
+     "nom": "Light Italic",
+     "poids": 300,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-LightItalic.ttf"
+    },
+    {
+     "nom": "Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-Italic.ttf"
+    },
+    {
+     "nom": "Medium Italic",
+     "poids": 500,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-MediumItalic.ttf"
+    },
+    {
+     "nom": "SemiBold Italic",
+     "poids": 600,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-SemiBoldItalic.ttf"
+    },
+    {
+     "nom": "Bold Italic",
+     "poids": 700,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-BoldItalic.ttf"
+    },
+    {
+     "nom": "ExtraBold Italic",
+     "poids": 800,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-ExtraBoldItalic.ttf"
+    },
+    {
+     "nom": "Black Italic",
+     "poids": 900,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-BlackItalic.ttf"
+    }
+   ]
+  },
+  {
+   "nom": "Familjen Grotesk",
+   "classement": "5.1_Sans_Grotesques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/familjengrotesk/FamiljenGrotesk%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 700.0,
+       "defaut": 400.0
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/familjengrotesk/FamiljenGrotesk-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 700.0,
+       "defaut": 400.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Inter",
+   "classement": "5.1_Sans_Grotesques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/Inter%5Bopsz%2Cwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "opsz",
+       "min": 14.0,
+       "max": 32.0,
+       "defaut": null
+      },
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/Inter-Italic%5Bopsz%2Cwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "opsz",
+       "min": 14.0,
+       "max": 32.0,
+       "defaut": null
+      },
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Public Sans",
+   "classement": "5.1_Sans_Grotesques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/publicsans/PublicSans%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/publicsans/PublicSans-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Schibsted Grotesk",
+   "classement": "5.1_Sans_Grotesques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/schibstedgrotesk/SchibstedGrotesk%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 900.0,
+       "defaut": 400.0
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/schibstedgrotesk/SchibstedGrotesk-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 900.0,
+       "defaut": 400.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Albert Sans",
+   "classement": "5.3_Sans_Géométriques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/albertsans/AlbertSans%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/albertsans/AlbertSans-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Epilogue",
+   "classement": "5.3_Sans_Géométriques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/epilogue/Epilogue%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/epilogue/Epilogue-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Figtree",
+   "classement": "5.3_Sans_Géométriques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/figtree/Figtree%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/figtree/Figtree-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Jost",
+   "classement": "5.3_Sans_Géométriques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/jost/Jost%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/jost/Jost-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Plus Jakarta Sans",
+   "classement": "5.3_Sans_Géométriques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/plusjakartasans/PlusJakartaSans%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 200.0,
+       "max": 800.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/plusjakartasans/PlusJakartaSans-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 200.0,
+       "max": 800.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Andika",
+   "classement": "5.2_Sans_Humanistes",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/andika/Andika-Regular.ttf"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/andika/Andika-Bold.ttf"
+    },
+    {
+     "nom": "Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/andika/Andika-Italic.ttf"
+    },
+    {
+     "nom": "Bold Italic",
+     "poids": 700,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/andika/Andika-BoldItalic.ttf"
+    }
+   ]
+  },
+  {
+   "nom": "Cantarell",
+   "classement": "5.2_Sans_Humanistes",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/cantarell/Cantarell-Regular.ttf"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/cantarell/Cantarell-Bold.ttf"
+    },
+    {
+     "nom": "Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/cantarell/Cantarell-Italic.ttf"
+    },
+    {
+     "nom": "Bold Italic",
+     "poids": 700,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/cantarell/Cantarell-BoldItalic.ttf"
+    }
+   ]
+  },
+  {
+   "nom": "REM",
+   "classement": "5.2_Sans_Humanistes",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/rem/REM%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/rem/REM-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Ysabeau",
+   "classement": "5.2_Sans_Humanistes",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/ysabeau/Ysabeau%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 1.0,
+       "max": 1000.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/ysabeau/Ysabeau-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 1.0,
+       "max": 1000.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Alegreya",
+   "classement": "3.1_Sér_Humanes",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/alegreya/Alegreya%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 900.0,
+       "defaut": 400.0
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/alegreya/Alegreya-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 900.0,
+       "defaut": 400.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Bona Nova",
+   "classement": "3.1_Sér_Humanes",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/bonanova/BonaNova-Regular.ttf"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/bonanova/BonaNova-Bold.ttf"
+    },
+    {
+     "nom": "Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/bonanova/BonaNova-Italic.ttf"
+    }
+   ]
+  },
+  {
+   "nom": "Labrada",
+   "classement": "3.1_Sér_Humanes",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/labrada/Labrada%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/labrada/Labrada-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Piazzolla",
+   "classement": "3.1_Sér_Humanes",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/piazzolla/Piazzolla%5Bopsz%2Cwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "opsz",
+       "min": 8.0,
+       "max": 30.0,
+       "defaut": null
+      },
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/piazzolla/Piazzolla-Italic%5Bopsz%2Cwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "opsz",
+       "min": 8.0,
+       "max": 30.0,
+       "defaut": null
+      },
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Rosarivo",
+   "classement": "3.1_Sér_Humanes",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/rosarivo/Rosarivo-Regular.ttf"
+    },
+    {
+     "nom": "Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/rosarivo/Rosarivo-Italic.ttf"
+    }
+   ]
+  },
+  {
+   "nom": "Simonetta",
+   "classement": "3.1_Sér_Humanes",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/simonetta/Simonetta-Regular.ttf"
+    },
+    {
+     "nom": "Black",
+     "poids": 900,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/simonetta/Simonetta-Black.ttf"
+    },
+    {
+     "nom": "Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/simonetta/Simonetta-Italic.ttf"
+    },
+    {
+     "nom": "Black Italic",
+     "poids": 900,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/simonetta/Simonetta-BlackItalic.ttf"
+    }
+   ]
+  },
+  {
+   "nom": "Cardo",
+   "classement": "3.2_Sér_Garaldes",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/cardo/Cardo-Regular.ttf"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/cardo/Cardo-Bold.ttf"
+    },
+    {
+     "nom": "Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/cardo/Cardo-Italic.ttf"
+    }
+   ]
+  },
+  {
+   "nom": "Libre Caslon Text",
+   "classement": "3.2_Sér_Garaldes",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/librecaslontext/LibreCaslonText%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 700.0,
+       "defaut": 400.0
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/librecaslontext/LibreCaslonText-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 700.0,
+       "defaut": 400.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Platypi",
+   "classement": "3.2_Sér_Garaldes",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/platypi/Platypi%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 800.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/platypi/Platypi-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 800.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Faustina",
+   "classement": "3.3_Sér_Réales",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/faustina/Faustina%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 800.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/faustina/Faustina-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 800.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Manuale",
+   "classement": "3.3_Sér_Réales",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/manuale/Manuale%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 800.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/manuale/Manuale-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 800.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "STIX Two Text",
+   "classement": "3.3_Sér_Réales",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/stixtwotext/STIXTwoText%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 700.0,
+       "defaut": 400.0
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/stixtwotext/STIXTwoText-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 700.0,
+       "defaut": 400.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Wittgenstein",
+   "classement": "3.3_Sér_Réales",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/wittgenstein/Wittgenstein%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 900.0,
+       "defaut": 400.0
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/wittgenstein/Wittgenstein-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 900.0,
+       "defaut": 400.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Bodoni Moda",
+   "classement": "3.4_Sér_Didones",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/bodonimoda/BodoniModa%5Bopsz%2Cwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "opsz",
+       "min": 6.0,
+       "max": 96.0,
+       "defaut": null
+      },
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 900.0,
+       "defaut": 400.0
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/bodonimoda/BodoniModa-Italic%5Bopsz%2Cwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "opsz",
+       "min": 6.0,
+       "max": 96.0,
+       "defaut": null
+      },
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 900.0,
+       "defaut": 400.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Libre Bodoni",
+   "classement": "3.4_Sér_Didones",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/librebodoni/LibreBodoni%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 700.0,
+       "defaut": 400.0
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/librebodoni/LibreBodoni-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 700.0,
+       "defaut": 400.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Playfair",
+   "classement": "3.4_Sér_Didones",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/playfair/Playfair%5Bopsz%2Cwdth%2Cwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "opsz",
+       "min": 5.0,
+       "max": 1200.0,
+       "defaut": null
+      },
+      {
+       "tag": "wdth",
+       "min": 87.5,
+       "max": 112.5,
+       "defaut": 100
+      },
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/playfair/Playfair-Italic%5Bopsz%2Cwdth%2Cwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "opsz",
+       "min": 5.0,
+       "max": 1200.0,
+       "defaut": null
+      },
+      {
+       "tag": "wdth",
+       "min": 87.5,
+       "max": 112.5,
+       "defaut": 100
+      },
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Unna",
+   "classement": "3.4_Sér_Didones",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/unna/Unna-Regular.ttf"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/unna/Unna-Bold.ttf"
+    },
+    {
+     "nom": "Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/unna/Unna-Italic.ttf"
+    },
+    {
+     "nom": "Bold Italic",
+     "poids": 700,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/unna/Unna-BoldItalic.ttf"
+    }
+   ]
+  },
+  {
+   "nom": "Andada Pro",
+   "classement": "4.1_Slab_Mécanes",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/andadapro/AndadaPro%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 840.0,
+       "defaut": 400.0
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/andadapro/AndadaPro-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 840.0,
+       "defaut": 400.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Besley",
+   "classement": "4.1_Slab_Mécanes",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/besley/Besley%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 900.0,
+       "defaut": 400.0
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/besley/Besley-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 900.0,
+       "defaut": 400.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nom": "Zilla Slab",
+   "classement": "4.1_Slab_Mécanes",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Light",
+     "poids": 300,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/zillaslab/ZillaSlab-Light.ttf"
+    },
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/zillaslab/ZillaSlab-Regular.ttf"
+    },
+    {
+     "nom": "Medium",
+     "poids": 500,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/zillaslab/ZillaSlab-Medium.ttf"
+    },
+    {
+     "nom": "SemiBold",
+     "poids": 600,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/zillaslab/ZillaSlab-SemiBold.ttf"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/zillaslab/ZillaSlab-Bold.ttf"
+    },
+    {
+     "nom": "Light Italic",
+     "poids": 300,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/zillaslab/ZillaSlab-LightItalic.ttf"
+    },
+    {
+     "nom": "Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/zillaslab/ZillaSlab-Italic.ttf"
+    },
+    {
+     "nom": "Medium Italic",
+     "poids": 500,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/zillaslab/ZillaSlab-MediumItalic.ttf"
+    },
+    {
+     "nom": "SemiBold Italic",
+     "poids": 600,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/zillaslab/ZillaSlab-SemiBoldItalic.ttf"
+    },
+    {
+     "nom": "Bold Italic",
+     "poids": 700,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/zillaslab/ZillaSlab-BoldItalic.ttf"
+    }
+   ]
+  }
+ ]
+}
