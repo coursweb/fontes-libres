@@ -1452,10 +1452,10 @@
   },
   {
    "nom": "Compagnon",
-   "classement": null,
-   "empattement": "autre",
+   "classement": "5.1_Sans_Grotesques",
+   "empattement": "sans",
    "licence": "Lib",
-   "mono": false,
+   "mono": true,
    "styles": [
     {
      "nom": "Light",
@@ -1482,7 +1482,7 @@
      "fichier": "fonts/Compagnon/fonts/webfonts/Compagnon-Bold.woff2"
     },
     {
-     "nom": "Light Italic",
+     "nom": "LightItalic",
      "poids": 300,
      "italique": true,
      "fichier": "fonts/Compagnon/fonts/Compagnon-LightItalic.otf"
@@ -1492,6 +1492,63 @@
      "poids": 400,
      "italique": true,
      "fichier": "fonts/Compagnon/fonts/webfonts/Compagnon-Italic.woff2"
+    }
+   ]
+  },
+  {
+   "nom": "Millimetre",
+   "classement": "5.3_Sans_Géométriques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Light",
+     "poids": 300,
+     "italique": false,
+     "fichier": "fonts/Millimetre/fonts/Millimetre-Light.otf"
+    },
+    {
+     "nom": "Light web",
+     "poids": 300,
+     "italique": false,
+     "fichier": "fonts/Millimetre/fonts/webfonts/Light/Millimetre-Light_web.woff2"
+    },
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "fonts/Millimetre/fonts/Millimetre-Regular.otf"
+    },
+    {
+     "nom": "Regular web",
+     "poids": 400,
+     "italique": false,
+     "fichier": "fonts/Millimetre/fonts/webfonts/Regular/Millimetre-Regular_web.woff2"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "fonts/Millimetre/fonts/Millimetre-Bold.otf"
+    },
+    {
+     "nom": "Bold web",
+     "poids": 700,
+     "italique": false,
+     "fichier": "fonts/Millimetre/fonts/webfonts/Bold/Millimetre-Bold_web.woff2"
+    },
+    {
+     "nom": "Extrablack",
+     "poids": 900,
+     "italique": false,
+     "fichier": "fonts/Millimetre/fonts/Millimetre-Extrablack.otf"
+    },
+    {
+     "nom": "Extrablack web",
+     "poids": 900,
+     "italique": false,
+     "fichier": "fonts/Millimetre/fonts/webfonts/Extrablack/Millimetre-Extrablack_web.woff2"
     }
    ]
   }
