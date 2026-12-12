@@ -11,5 +11,5 @@ Mettre à jour (connexion internet nécessaire) :
 
     python3 ../font-selector/outils/fontes-google.py
 
-puis pousser sur GitHub (`coursweb/fontes-libres-ms`, branche `main`).
+puis pousser sur GitHub (`coursweb/fontes-libres`, branche `main`).
 L'adresse lue par font-selector est dans la constante `SOURCES_WEB` de `font-selector/index.html`.
