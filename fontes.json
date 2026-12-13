@@ -1619,6 +1619,82 @@
    "_ligne": "Elms Sans ; 5.3_Sans_Géométriques"
   },
   {
+   "nom": "Geom",
+   "classement": "5.3_Sans_Géométriques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/geom/Geom%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/geom/Geom-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ],
+   "_ligne": "Geom ; 5.3_Sans_Géométriques"
+  },
+  {
+   "nom": "Host Grotesk",
+   "classement": "5.3_Sans_Géométriques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/hostgrotesk/HostGrotesk%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 800.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/hostgrotesk/HostGrotesk-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 800.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ],
+   "_ligne": "Host Grotesk ; 5.3_Sans_Géométriques"
+  },
+  {
    "nom": "Mozilla Headline",
    "classement": "5.2_Sans_Humanistes",
    "empattement": "sans",
@@ -1733,6 +1809,44 @@
     }
    ],
    "_ligne": "Vend Sans ; 5.2_Sans_Humanistes"
+  },
+  {
+   "nom": "Amarna",
+   "classement": "5.2_Sans_Humanistes",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/amarna/Amarna%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 700.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/amarna/Amarna-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 700.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ],
+   "_ligne": "Amarna ; 5.2_Sans_Humanistes"
   },
   {
    "nom": "Faculty Glyphic",
