@@ -1673,6 +1673,30 @@
    "_ligne": "Mozilla Text ; 5.2_Sans_Humanistes"
   },
   {
+   "nom": "Momo Trust Sans",
+   "classement": "5.2_Sans_Humanistes",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/momotrustsans/MomoTrustSans%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 200.0,
+       "max": 800.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ],
+   "_ligne": "Momo Trust Sans ; 5.2_Sans_Humanistes"
+  },
+  {
    "nom": "Vend Sans",
    "classement": "5.2_Sans_Humanistes",
    "empattement": "sans",
@@ -1724,7 +1748,8 @@
      "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/facultyglyphic/FacultyGlyphic-Regular.ttf"
     }
    ],
-   "_ligne": "Faculty Glyphic ; 1_Inc"
+   "texte": true,
+   "_ligne": "Faculty Glyphic ; 1_Inc ; texte=oui"
   },
   {
    "nom": "Besley",
