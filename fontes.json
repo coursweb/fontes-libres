@@ -2185,6 +2185,478 @@
    "_ligne": "Recursive ; 5.1_Sans_Grotesques ; github=https://github.com/arrowtype/recursive/blob/main/fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_variable/Recursive_VF_1.085--subset-GF_latin_basic.woff2 ; axes=https://github.com/arrowtype/recursive/blob/main/fonts/ArrowType-Recursive-1.085/Recursive_Desktop/Recursive_VF_1.085.ttf"
   },
   {
+   "nom": "Iosevka",
+   "classement": "5.1_Sans_Grotesques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": true,
+   "styles": [
+    {
+     "nom": "Thin",
+     "poids": 100,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-100-normal.woff2"
+    },
+    {
+     "nom": "ExtraLight",
+     "poids": 200,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-200-normal.woff2"
+    },
+    {
+     "nom": "Light",
+     "poids": 300,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-300-normal.woff2"
+    },
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-400-normal.woff2"
+    },
+    {
+     "nom": "Medium",
+     "poids": 500,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-500-normal.woff2"
+    },
+    {
+     "nom": "SemiBold",
+     "poids": 600,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-600-normal.woff2"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-700-normal.woff2"
+    },
+    {
+     "nom": "ExtraBold",
+     "poids": 800,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-800-normal.woff2"
+    },
+    {
+     "nom": "Black",
+     "poids": 900,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-900-normal.woff2"
+    },
+    {
+     "nom": "Thin Italic",
+     "poids": 100,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-100-italic.woff2"
+    },
+    {
+     "nom": "ExtraLight Italic",
+     "poids": 200,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-200-italic.woff2"
+    },
+    {
+     "nom": "Light Italic",
+     "poids": 300,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-300-italic.woff2"
+    },
+    {
+     "nom": "Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-400-italic.woff2"
+    },
+    {
+     "nom": "Medium Italic",
+     "poids": 500,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-500-italic.woff2"
+    },
+    {
+     "nom": "SemiBold Italic",
+     "poids": 600,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-600-italic.woff2"
+    },
+    {
+     "nom": "Bold Italic",
+     "poids": 700,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-700-italic.woff2"
+    },
+    {
+     "nom": "ExtraBold Italic",
+     "poids": 800,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-800-italic.woff2"
+    },
+    {
+     "nom": "Black Italic",
+     "poids": 900,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-900-italic.woff2"
+    }
+   ],
+   "_ligne": "Iosevka ; 5.1_Sans_Grotesques ; mono ; fontsource=iosevka"
+  },
+  {
+   "nom": "Iosevka Slab",
+   "classement": "4.2_Slab_Monos",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Thin",
+     "poids": 100,
+     "italique": false,
+     "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-thin.woff2"
+    },
+    {
+     "nom": "ExtraLight",
+     "poids": 200,
+     "italique": false,
+     "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-extralight.woff2"
+    },
+    {
+     "nom": "Light",
+     "poids": 300,
+     "italique": false,
+     "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-light.woff2"
+    },
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-regular.woff2"
+    },
+    {
+     "nom": "Medium",
+     "poids": 500,
+     "italique": false,
+     "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-medium.woff2"
+    },
+    {
+     "nom": "SemiBold",
+     "poids": 600,
+     "italique": false,
+     "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-semibold.woff2"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-bold.woff2"
+    },
+    {
+     "nom": "ExtraBold",
+     "poids": 800,
+     "italique": false,
+     "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-extrabold.woff2"
+    },
+    {
+     "nom": "Black",
+     "poids": 900,
+     "italique": false,
+     "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-heavy.woff2"
+    },
+    {
+     "nom": "Thin Italic",
+     "poids": 100,
+     "italique": true,
+     "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-thinitalic.woff2"
+    },
+    {
+     "nom": "ExtraLight Italic",
+     "poids": 200,
+     "italique": true,
+     "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-extralightitalic.woff2"
+    },
+    {
+     "nom": "Light Italic",
+     "poids": 300,
+     "italique": true,
+     "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-lightitalic.woff2"
+    },
+    {
+     "nom": "Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-italic.woff2"
+    },
+    {
+     "nom": "Medium Italic",
+     "poids": 500,
+     "italique": true,
+     "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-mediumitalic.woff2"
+    },
+    {
+     "nom": "SemiBold Italic",
+     "poids": 600,
+     "italique": true,
+     "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-semibolditalic.woff2"
+    },
+    {
+     "nom": "Bold Italic",
+     "poids": 700,
+     "italique": true,
+     "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-bolditalic.woff2"
+    },
+    {
+     "nom": "ExtraBold Italic",
+     "poids": 800,
+     "italique": true,
+     "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-extrabolditalic.woff2"
+    },
+    {
+     "nom": "Black Italic",
+     "poids": 900,
+     "italique": true,
+     "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-heavyitalic.woff2"
+    }
+   ],
+   "_ligne": "Iosevka Slab ; 4.2_Slab_Monos ; css=https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/iosevka-slab.css"
+  },
+  {
+   "nom": "Iosevka Aile",
+   "classement": "5.1_Sans_Grotesques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Thin",
+     "poids": 100,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-100-normal.woff2"
+    },
+    {
+     "nom": "ExtraLight",
+     "poids": 200,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-200-normal.woff2"
+    },
+    {
+     "nom": "Light",
+     "poids": 300,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-300-normal.woff2"
+    },
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-400-normal.woff2"
+    },
+    {
+     "nom": "Medium",
+     "poids": 500,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-500-normal.woff2"
+    },
+    {
+     "nom": "SemiBold",
+     "poids": 600,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-600-normal.woff2"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-700-normal.woff2"
+    },
+    {
+     "nom": "ExtraBold",
+     "poids": 800,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-800-normal.woff2"
+    },
+    {
+     "nom": "Black",
+     "poids": 900,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-900-normal.woff2"
+    },
+    {
+     "nom": "Thin Italic",
+     "poids": 100,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-100-italic.woff2"
+    },
+    {
+     "nom": "ExtraLight Italic",
+     "poids": 200,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-200-italic.woff2"
+    },
+    {
+     "nom": "Light Italic",
+     "poids": 300,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-300-italic.woff2"
+    },
+    {
+     "nom": "Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-400-italic.woff2"
+    },
+    {
+     "nom": "Medium Italic",
+     "poids": 500,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-500-italic.woff2"
+    },
+    {
+     "nom": "SemiBold Italic",
+     "poids": 600,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-600-italic.woff2"
+    },
+    {
+     "nom": "Bold Italic",
+     "poids": 700,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-700-italic.woff2"
+    },
+    {
+     "nom": "ExtraBold Italic",
+     "poids": 800,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-800-italic.woff2"
+    },
+    {
+     "nom": "Black Italic",
+     "poids": 900,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-900-italic.woff2"
+    }
+   ],
+   "_ligne": "Iosevka Aile ; 5.1_Sans_Grotesques ; fontsource=iosevka-aile"
+  },
+  {
+   "nom": "Iosevka Etoile",
+   "classement": "4.1_Slab_Mécanes",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Thin",
+     "poids": 100,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-100-normal.woff2"
+    },
+    {
+     "nom": "ExtraLight",
+     "poids": 200,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-200-normal.woff2"
+    },
+    {
+     "nom": "Light",
+     "poids": 300,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-300-normal.woff2"
+    },
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-400-normal.woff2"
+    },
+    {
+     "nom": "Medium",
+     "poids": 500,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-500-normal.woff2"
+    },
+    {
+     "nom": "SemiBold",
+     "poids": 600,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-600-normal.woff2"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-700-normal.woff2"
+    },
+    {
+     "nom": "ExtraBold",
+     "poids": 800,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-800-normal.woff2"
+    },
+    {
+     "nom": "Black",
+     "poids": 900,
+     "italique": false,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-900-normal.woff2"
+    },
+    {
+     "nom": "Thin Italic",
+     "poids": 100,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-100-italic.woff2"
+    },
+    {
+     "nom": "ExtraLight Italic",
+     "poids": 200,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-200-italic.woff2"
+    },
+    {
+     "nom": "Light Italic",
+     "poids": 300,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-300-italic.woff2"
+    },
+    {
+     "nom": "Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-400-italic.woff2"
+    },
+    {
+     "nom": "Medium Italic",
+     "poids": 500,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-500-italic.woff2"
+    },
+    {
+     "nom": "SemiBold Italic",
+     "poids": 600,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-600-italic.woff2"
+    },
+    {
+     "nom": "Bold Italic",
+     "poids": 700,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-700-italic.woff2"
+    },
+    {
+     "nom": "ExtraBold Italic",
+     "poids": 800,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-800-italic.woff2"
+    },
+    {
+     "nom": "Black Italic",
+     "poids": 900,
+     "italique": true,
+     "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-900-italic.woff2"
+    }
+   ],
+   "_ligne": "Iosevka Etoile ; 4.1_Slab_Mécanes ; fontsource=iosevka-etoile"
+  },
+  {
    "nom": "Basteleur",
    "classement": "6_Exp",
    "empattement": "autre",
