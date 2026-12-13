@@ -1442,6 +1442,43 @@
    ]
   },
   {
+   "nom": "Sofia Sans",
+   "classement": "5.1_Sans_Grotesques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/lettersoup/Sofia-Sans/master/fonts/variable/Normal/SofiaSans%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 1.0,
+       "max": 1000.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/lettersoup/Sofia-Sans/master/fonts/variable/Normal/SofiaSans-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 1.0,
+       "max": 1000.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ]
+  },
+  {
    "nom": "Geist",
    "classement": "5.1_Sans_Grotesques",
    "empattement": "sans",
@@ -1475,384 +1512,6 @@
        "defaut": 400
       }
      ]
-    }
-   ]
-  },
-  {
-   "nom": "Geist Mono",
-   "classement": null,
-   "empattement": "autre",
-   "licence": "Lib",
-   "mono": true,
-   "styles": [
-    {
-     "nom": "Variable",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/vercel/geist-font/main/fonts/GeistMono/variable/GeistMono%5Bwght%5D.ttf",
-     "axes": [
-      {
-       "tag": "wght",
-       "min": 100.0,
-       "max": 900.0,
-       "defaut": 400
-      }
-     ]
-    },
-    {
-     "nom": "Variable Italic",
-     "poids": 400,
-     "italique": true,
-     "fichier": "https://raw.githubusercontent.com/vercel/geist-font/main/fonts/GeistMono/variable/GeistMono-Italic%5Bwght%5D.ttf",
-     "axes": [
-      {
-       "tag": "wght",
-       "min": 100.0,
-       "max": 900.0,
-       "defaut": 400
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "nom": "Faune",
-   "classement": "5.2_Sans_Humanistes",
-   "empattement": "sans",
-   "licence": "Lib",
-   "mono": false,
-   "styles": [
-    {
-     "nom": "Display Thin",
-     "poids": 100,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/coursweb/faune-font/main/Webfonts/Webfonts/woff2/Faune-Display_Thin.woff2"
-    },
-    {
-     "nom": "Text Regular",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/coursweb/faune-font/main/Webfonts/Webfonts/woff2/Faune-Text_Regular.woff2"
-    },
-    {
-     "nom": "Text Bold",
-     "poids": 700,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/coursweb/faune-font/main/Webfonts/Webfonts/woff2/Faune-Text_Bold.woff2"
-    },
-    {
-     "nom": "Display Black",
-     "poids": 900,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/coursweb/faune-font/main/Webfonts/Webfonts/woff2/Faune-Display_Black.woff2"
-    },
-    {
-     "nom": "Text Italic",
-     "poids": 400,
-     "italique": true,
-     "fichier": "https://raw.githubusercontent.com/coursweb/faune-font/main/Webfonts/Webfonts/woff2/Faune-Text_Italic.woff2"
-    },
-    {
-     "nom": "Display Bold Italic",
-     "poids": 700,
-     "italique": true,
-     "fichier": "https://raw.githubusercontent.com/coursweb/faune-font/main/Webfonts/Webfonts/woff2/Faune-Display_Bold_Italic.woff2"
-    }
-   ]
-  },
-  {
-   "nom": "Bricolage Grotesque",
-   "classement": "5.1_Sans_Grotesques",
-   "empattement": "sans",
-   "licence": "Lib",
-   "mono": false,
-   "styles": [
-    {
-     "nom": "Variable",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/ateliertriay/bricolage/main/fonts/variable/BricolageGrotesque%5Bopsz%2Cwdth%2Cwght%5D.ttf",
-     "axes": [
-      {
-       "tag": "opsz",
-       "min": 12.0,
-       "max": 96.0,
-       "defaut": null
-      },
-      {
-       "tag": "wght",
-       "min": 200.0,
-       "max": 800.0,
-       "defaut": 400
-      },
-      {
-       "tag": "wdth",
-       "min": 75.0,
-       "max": 100.0,
-       "defaut": 100.0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "nom": "Martian Mono",
-   "classement": null,
-   "empattement": "autre",
-   "licence": "Lib",
-   "mono": true,
-   "styles": [
-    {
-     "nom": "Variable",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/evilmartians/mono/main/fonts/variable/MartianMono%5Bwdth%2Cwght%5D.ttf",
-     "axes": [
-      {
-       "tag": "wght",
-       "min": 100.0,
-       "max": 800.0,
-       "defaut": 400
-      },
-      {
-       "tag": "wdth",
-       "min": 75.0,
-       "max": 112.5,
-       "defaut": 112.5
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "nom": "Martian Grotesk",
-   "classement": "5.3_Sans_Géométriques",
-   "empattement": "sans",
-   "licence": "Lib",
-   "mono": false,
-   "styles": [
-    {
-     "nom": "Variable",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/evilmartians/grotesk/main/fonts/variable/MartianGrotesk%5Bwdth%2Cwght%5D.ttf",
-     "axes": [
-      {
-       "tag": "wght",
-       "min": 100.0,
-       "max": 1000.0,
-       "defaut": 400
-      },
-      {
-       "tag": "wdth",
-       "min": 75.0,
-       "max": 200.0,
-       "defaut": 100.0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "nom": "Victor Mono",
-   "classement": null,
-   "empattement": "autre",
-   "licence": "Lib",
-   "mono": true,
-   "styles": [
-    {
-     "nom": "Regular",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/rubjo/victor-mono/master/dist/woff2/VictorMono-Regular.woff2"
-    },
-    {
-     "nom": "Bold",
-     "poids": 700,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/rubjo/victor-mono/master/dist/woff2/VictorMono-Bold.woff2"
-    },
-    {
-     "nom": "Italic",
-     "poids": 400,
-     "italique": true,
-     "fichier": "https://raw.githubusercontent.com/rubjo/victor-mono/master/dist/woff2/VictorMono-Italic.woff2"
-    },
-    {
-     "nom": "BoldItalic",
-     "poids": 700,
-     "italique": true,
-     "fichier": "https://raw.githubusercontent.com/rubjo/victor-mono/master/dist/woff2/VictorMono-BoldItalic.woff2"
-    }
-   ]
-  },
-  {
-   "nom": "Apfel Grotezk",
-   "classement": "5.1_Sans_Grotesques",
-   "empattement": "sans",
-   "licence": "Lib",
-   "mono": false,
-   "styles": [
-    {
-     "nom": "Brukt",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/apfel-grotezk/main/fonts/ApfelGrotezk-Brukt.woff2"
-    },
-    {
-     "nom": "Fett",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/apfel-grotezk/main/fonts/ApfelGrotezk-Fett.woff2"
-    },
-    {
-     "nom": "Mittel",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/apfel-grotezk/main/fonts/ApfelGrotezk-Mittel.woff2"
-    },
-    {
-     "nom": "Regular",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/apfel-grotezk/main/fonts/ApfelGrotezk-Regular.woff2"
-    },
-    {
-     "nom": "Satt",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/apfel-grotezk/main/fonts/ApfelGrotezk-Satt.woff2"
-    }
-   ]
-  },
-  {
-   "nom": "Ortica",
-   "classement": "3.2_Sér_Garaldes",
-   "empattement": "serif",
-   "licence": "Lib",
-   "mono": false,
-   "styles": [
-    {
-     "nom": "Linear Light",
-     "poids": 300,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/ortica/main/fonts/OrticaLinear-Light.woff2"
-    },
-    {
-     "nom": "Linear Regular",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/ortica/main/fonts/OrticaLinear-Regular.woff2"
-    },
-    {
-     "nom": "Angular Bold",
-     "poids": 700,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/ortica/main/fonts/OrticaAngular-Bold.woff2"
-    },
-    {
-     "nom": "Linear Bold",
-     "poids": 700,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/ortica/main/fonts/OrticaLinear-Bold.woff2"
-    }
-   ]
-  },
-  {
-   "nom": "Ronzino",
-   "classement": "5.1_Sans_Grotesques",
-   "empattement": "sans",
-   "licence": "Lib",
-   "mono": false,
-   "styles": [
-    {
-     "nom": "Regular",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/ronzino/main/fonts/Ronzino-Regular.woff2"
-    },
-    {
-     "nom": "Medium",
-     "poids": 500,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/ronzino/main/fonts/Ronzino-Medium.woff2"
-    },
-    {
-     "nom": "Bold",
-     "poids": 700,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/ronzino/main/fonts/Ronzino-Bold.woff2"
-    },
-    {
-     "nom": "Oblique",
-     "poids": 400,
-     "italique": true,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/ronzino/main/fonts/Ronzino-Oblique.woff2"
-    },
-    {
-     "nom": "MediumOblique",
-     "poids": 500,
-     "italique": true,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/ronzino/main/fonts/Ronzino-MediumOblique.woff2"
-    },
-    {
-     "nom": "BoldOblique",
-     "poids": 700,
-     "italique": true,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/ronzino/main/fonts/Ronzino-BoldOblique.woff2"
-    }
-   ]
-  },
-  {
-   "nom": "Aujournuit",
-   "classement": "3.2_Sér_Garaldes",
-   "empattement": "serif",
-   "licence": "Lib",
-   "mono": false,
-   "styles": [
-    {
-     "nom": "Airy",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/aujournuit/main/fonts/Aujournuit-Airy.woff2"
-    },
-    {
-     "nom": "Condensed",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/aujournuit/main/fonts/Aujournuit-Condensed.woff2"
-    },
-    {
-     "nom": "Densed",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/aujournuit/main/fonts/Aujournuit-Densed.woff2"
-    },
-    {
-     "nom": "Regular",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/aujournuit/main/fonts/Aujournuit-Regular.woff2"
-    },
-    {
-     "nom": "Variable",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/aujournuit/main/fonts/Aujournuit-VariableVF.woff2",
-     "axes": [
-      {
-       "tag": "wdth",
-       "min": 50.0,
-       "max": 200.0,
-       "defaut": 50.0
-      }
-     ]
-    },
-    {
-     "nom": "Wide",
-     "poids": 400,
-     "italique": false,
-     "fichier": "https://raw.githubusercontent.com/collletttivo/aujournuit/main/fonts/Aujournuit-Wide.woff2"
     }
    ]
   },
@@ -1933,22 +1592,10 @@
      "nom": "Light",
      "poids": 300,
      "italique": false,
-     "fichier": "fonts/Millimetre/fonts/webfonts/Light/Millimetre-Light_web.woff"
-    },
-    {
-     "nom": "Light web",
-     "poids": 300,
-     "italique": false,
      "fichier": "fonts/Millimetre/fonts/webfonts/Light/Millimetre-Light_web.woff2"
     },
     {
      "nom": "Regular",
-     "poids": 400,
-     "italique": false,
-     "fichier": "fonts/Millimetre/fonts/webfonts/Regular/Millimetre-Regular_web.woff"
-    },
-    {
-     "nom": "Regular web",
      "poids": 400,
      "italique": false,
      "fichier": "fonts/Millimetre/fonts/webfonts/Regular/Millimetre-Regular_web.woff2"
@@ -1957,22 +1604,10 @@
      "nom": "Bold",
      "poids": 700,
      "italique": false,
-     "fichier": "fonts/Millimetre/fonts/webfonts/Bold/Millimetre-Bold_web.woff"
-    },
-    {
-     "nom": "Bold web",
-     "poids": 700,
-     "italique": false,
      "fichier": "fonts/Millimetre/fonts/webfonts/Bold/Millimetre-Bold_web.woff2"
     },
     {
      "nom": "Extrablack",
-     "poids": 900,
-     "italique": false,
-     "fichier": "fonts/Millimetre/fonts/webfonts/Extrablack/Millimetre-Extrablack_web.woff"
-    },
-    {
-     "nom": "Extrablack web",
      "poids": 900,
      "italique": false,
      "fichier": "fonts/Millimetre/fonts/webfonts/Extrablack/Millimetre-Extrablack_web.woff2"
