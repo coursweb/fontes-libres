@@ -2137,6 +2137,54 @@
    "_ligne": "Aujournuit ; 3.2_Sér_Garaldes ; github=https://github.com/collletttivo/aujournuit/tree/main/fonts"
   },
   {
+   "nom": "Recursive",
+   "classement": "5.1_Sans_Grotesques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/arrowtype/recursive/main/fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_variable/Recursive_VF_1.085--subset-GF_latin_basic.woff2",
+     "axes": [
+      {
+       "tag": "MONO",
+       "min": 0.0,
+       "max": 1.0,
+       "defaut": 0.0
+      },
+      {
+       "tag": "CASL",
+       "min": 0.0,
+       "max": 1.0,
+       "defaut": 0.0
+      },
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 1000.0,
+       "defaut": 400
+      },
+      {
+       "tag": "slnt",
+       "min": -15.0,
+       "max": 0.0,
+       "defaut": 0.0
+      },
+      {
+       "tag": "CRSV",
+       "min": 0.0,
+       "max": 1.0,
+       "defaut": 0.5
+      }
+     ]
+    }
+   ],
+   "_ligne": "Recursive ; 5.1_Sans_Grotesques ; github=https://github.com/arrowtype/recursive/blob/main/fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_variable/Recursive_VF_1.085--subset-GF_latin_basic.woff2 ; axes=https://github.com/arrowtype/recursive/blob/main/fonts/ArrowType-Recursive-1.085/Recursive_Desktop/Recursive_VF_1.085.ttf"
+  },
+  {
    "nom": "Basteleur",
    "classement": "6_Exp",
    "empattement": "autre",
