@@ -1395,6 +1395,338 @@
    "_ligne": "Andada Pro ; 4.1_Slab_Mécanes"
   },
   {
+   "nom": "Valley Sans",
+   "classement": "5.2_Sans_Humanistes",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/valleysans/ValleySans%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/valleysans/ValleySans-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ],
+   "_ligne": "Valley Sans ; 5.2_Sans_Humanistes"
+  },
+  {
+   "nom": "Strichpunkt Sans",
+   "classement": "5.1_Sans_Grotesques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/strichpunktsans/StrichpunktSans%5Bwdth%2Cwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wdth",
+       "min": 100.0,
+       "max": 200.0,
+       "defaut": 100.0
+      },
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 900.0,
+       "defaut": 400.0
+      }
+     ]
+    }
+   ],
+   "_ligne": "Strichpunkt Sans ; 5.1_Sans_Grotesques"
+  },
+  {
+   "nom": "Special Gothic",
+   "classement": "5.1_Sans_Grotesques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/specialgothic/SpecialGothic%5Bwdth%2Cwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wdth",
+       "min": 75.0,
+       "max": 125.0,
+       "defaut": 100
+      },
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 700.0,
+       "defaut": 400.0
+      }
+     ]
+    }
+   ],
+   "_ligne": "Special Gothic ; 5.1_Sans_Grotesques"
+  },
+  {
+   "nom": "Liter",
+   "classement": "5.3_Sans_Géométriques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/liter/Liter-Regular.ttf"
+    }
+   ],
+   "_ligne": "Liter ; 5.3_Sans_Géométriques"
+  },
+  {
+   "nom": "Akt",
+   "classement": "5.1_Sans_Grotesques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/akt/Akt%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ],
+   "_ligne": "Akt ; 5.1_Sans_Grotesques"
+  },
+  {
+   "nom": "TASA Orbiter",
+   "classement": "5.3_Sans_Géométriques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/tasaorbiter/TASAOrbiter%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 800.0,
+       "defaut": 400.0
+      }
+     ]
+    }
+   ],
+   "_ligne": "TASA Orbiter ; 5.3_Sans_Géométriques"
+  },
+  {
+   "nom": "TASA Explorer",
+   "classement": "5.3_Sans_Géométriques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/tasaexplorer/TASAExplorer%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 400.0,
+       "max": 800.0,
+       "defaut": 400.0
+      }
+     ]
+    }
+   ],
+   "_ligne": "TASA Explorer ; 5.3_Sans_Géométriques"
+  },
+  {
+   "nom": "Elms Sans",
+   "classement": "5.3_Sans_Géométriques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/elmssans/ElmsSans%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/elmssans/ElmsSans-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ],
+   "_ligne": "Elms Sans ; 5.3_Sans_Géométriques"
+  },
+  {
+   "nom": "Mozilla Headline",
+   "classement": "5.2_Sans_Humanistes",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/mozillaheadline/MozillaHeadline%5Bwdth%2Cwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wdth",
+       "min": 75.0,
+       "max": 125.0,
+       "defaut": 100
+      },
+      {
+       "tag": "wght",
+       "min": 200.0,
+       "max": 700.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ],
+   "_ligne": "Mozilla Headline ; 5.2_Sans_Humanistes"
+  },
+  {
+   "nom": "Mozilla Text",
+   "classement": "5.2_Sans_Humanistes",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/mozillatext/MozillaText%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 200.0,
+       "max": 700.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ],
+   "_ligne": "Mozilla Text ; 5.2_Sans_Humanistes"
+  },
+  {
+   "nom": "Vend Sans",
+   "classement": "5.2_Sans_Humanistes",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/vendsans/VendSans%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 700.0,
+       "defaut": 400
+      }
+     ]
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/vendsans/VendSans-Italic%5Bwght%5D.ttf",
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 700.0,
+       "defaut": 400
+      }
+     ]
+    }
+   ],
+   "_ligne": "Vend Sans ; 5.2_Sans_Humanistes"
+  },
+  {
+   "nom": "Faculty Glyphic",
+   "classement": "1_Inc",
+   "empattement": "autre",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/facultyglyphic/FacultyGlyphic-Regular.ttf"
+    }
+   ],
+   "_ligne": "Faculty Glyphic ; 1_Inc"
+  },
+  {
    "nom": "Besley",
    "classement": "4.1_Slab_Mécanes",
    "empattement": "serif",
