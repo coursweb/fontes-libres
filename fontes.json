@@ -1849,6 +1849,62 @@
    "_ligne": "Amarna ; 5.2_Sans_Humanistes"
   },
   {
+   "nom": "Boldonse",
+   "classement": "6_Exp",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/boldonse/Boldonse-Regular.ttf"
+    }
+   ],
+   "_ligne": "Boldonse ; 6_Exp ; sans"
+  },
+  {
+   "nom": "Hedvig Letters Serif",
+   "classement": "3.2_Sér_Garaldes",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/hedviglettersserif/HedvigLettersSerif%5Bopsz%5D.ttf",
+     "axes": [
+      {
+       "tag": "opsz",
+       "min": 12.0,
+       "max": 24.0,
+       "defaut": null
+      }
+     ]
+    }
+   ],
+   "_ligne": "Hedvig Letters Serif ; 3.2_Sér_Garaldes"
+  },
+  {
+   "nom": "Hedvig Letters Sans",
+   "classement": "5.1_Sans_Grotesques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/hedvigletterssans/HedvigLettersSans-Regular.ttf"
+    }
+   ],
+   "_ligne": "Hedvig Letters Sans ; 5.1_Sans_Grotesques"
+  },
+  {
    "nom": "Faculty Glyphic",
    "classement": "1_Inc",
    "empattement": "autre",
