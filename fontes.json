@@ -216,7 +216,7 @@
      "nom": "Variable",
      "poids": 400,
      "italique": false,
-     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/Inter%5Bopsz%2Cwght%5D.ttf",
+     "fichier": "https://raw.githubusercontent.com/rsms/inter/master/docs/font-files/InterVariable.woff2",
      "axes": [
       {
        "tag": "opsz",
@@ -236,7 +236,7 @@
      "nom": "Variable Italic",
      "poids": 400,
      "italique": true,
-     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/Inter-Italic%5Bopsz%2Cwght%5D.ttf",
+     "fichier": "https://raw.githubusercontent.com/rsms/inter/master/docs/font-files/InterVariable-Italic.woff2",
      "axes": [
       {
        "tag": "opsz",
@@ -1334,13 +1334,19 @@
      "nom": "Variable",
      "poids": 400,
      "italique": false,
-     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/besley/Besley%5Bwght%5D.ttf",
+     "fichier": "https://raw.githubusercontent.com/indestructible-type/Besley/master/fonts/variable/Besley%5Bwdth%2Cwght%5D.ttf",
      "axes": [
       {
        "tag": "wght",
        "min": 400.0,
        "max": 900.0,
        "defaut": 400.0
+      },
+      {
+       "tag": "wdth",
+       "min": 75.0,
+       "max": 100.0,
+       "defaut": 100.0
       }
      ]
     },
@@ -1348,13 +1354,19 @@
      "nom": "Variable Italic",
      "poids": 400,
      "italique": true,
-     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/besley/Besley-Italic%5Bwght%5D.ttf",
+     "fichier": "https://raw.githubusercontent.com/indestructible-type/Besley/master/fonts/variable/Besley-Italic%5Bwdth%2Cwght%5D.ttf",
      "axes": [
       {
        "tag": "wght",
        "min": 400.0,
        "max": 900.0,
        "defaut": 400.0
+      },
+      {
+       "tag": "wdth",
+       "min": 75.0,
+       "max": 100.0,
+       "defaut": 100.0
       }
      ]
     }
