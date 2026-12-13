@@ -302,7 +302,7 @@
      "nom": "Variable",
      "poids": 400,
      "italique": false,
-     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/schibstedgrotesk/SchibstedGrotesk%5Bwght%5D.ttf",
+     "fichier": "https://raw.githubusercontent.com/schibsted/schibsted-grotesk/main/fonts/variable/SchibstedGrotesk%5Bwght%5D.woff2",
      "axes": [
       {
        "tag": "wght",
@@ -316,7 +316,7 @@
      "nom": "Variable Italic",
      "poids": 400,
      "italique": true,
-     "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/schibstedgrotesk/SchibstedGrotesk-Italic%5Bwght%5D.ttf",
+     "fichier": "https://raw.githubusercontent.com/schibsted/schibsted-grotesk/main/fonts/variable/SchibstedGrotesk-Italic%5Bwght%5D.woff2",
      "axes": [
       {
        "tag": "wght",
@@ -1482,7 +1482,7 @@
      "fichier": "fonts/Compagnon/fonts/webfonts/Compagnon-Bold.woff2"
     },
     {
-     "nom": "LightItalic",
+     "nom": "Light Italic",
      "poids": 300,
      "italique": true,
      "fichier": "fonts/Compagnon/fonts/Compagnon-LightItalic.otf"
@@ -1506,7 +1506,7 @@
      "nom": "Light",
      "poids": 300,
      "italique": false,
-     "fichier": "fonts/Millimetre/fonts/Millimetre-Light.otf"
+     "fichier": "fonts/Millimetre/fonts/webfonts/Light/Millimetre-Light_web.woff"
     },
     {
      "nom": "Light web",
@@ -1518,7 +1518,7 @@
      "nom": "Regular",
      "poids": 400,
      "italique": false,
-     "fichier": "fonts/Millimetre/fonts/Millimetre-Regular.otf"
+     "fichier": "fonts/Millimetre/fonts/webfonts/Regular/Millimetre-Regular_web.woff"
     },
     {
      "nom": "Regular web",
@@ -1530,7 +1530,7 @@
      "nom": "Bold",
      "poids": 700,
      "italique": false,
-     "fichier": "fonts/Millimetre/fonts/Millimetre-Bold.otf"
+     "fichier": "fonts/Millimetre/fonts/webfonts/Bold/Millimetre-Bold_web.woff"
     },
     {
      "nom": "Bold web",
@@ -1542,7 +1542,7 @@
      "nom": "Extrablack",
      "poids": 900,
      "italique": false,
-     "fichier": "fonts/Millimetre/fonts/Millimetre-Extrablack.otf"
+     "fichier": "fonts/Millimetre/fonts/webfonts/Extrablack/Millimetre-Extrablack_web.woff"
     },
     {
      "nom": "Extrablack web",
