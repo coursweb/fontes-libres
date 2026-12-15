@@ -4287,6 +4287,312 @@
    "_ligne": "Nudles ; 6_Exp ; github=https://github.com/coursweb/nudles-font/tree/main/webfonts"
   },
   {
+   "nom": "BBB Sprat",
+   "classement": "3.3_Sér_Réales",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Condensed Thin",
+     "poids": 100,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/BBB-sprat-font/main/webfonts/BBBSprat-CondensedThin.woff2"
+    },
+    {
+     "nom": "Extended Thin",
+     "poids": 100,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/BBB-sprat-font/main/webfonts/BBBSprat-ExtendedThin.woff2"
+    },
+    {
+     "nom": "Regular Thin",
+     "poids": 100,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/BBB-sprat-font/main/webfonts/BBBSprat-RegularThin.woff2"
+    },
+    {
+     "nom": "Condensed Light",
+     "poids": 300,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/BBB-sprat-font/main/webfonts/BBBSprat-CondensedLight.woff2"
+    },
+    {
+     "nom": "Extended Light",
+     "poids": 300,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/BBB-sprat-font/main/webfonts/BBBSprat-ExtendedLight.woff2"
+    },
+    {
+     "nom": "Regularlight",
+     "poids": 300,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/BBB-sprat-font/main/webfonts/BBBSprat-Regularlight.woff2"
+    },
+    {
+     "nom": "Condensed Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/BBB-sprat-font/main/webfonts/BBBSprat-CondensedRegular.woff2"
+    },
+    {
+     "nom": "Extended Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/BBB-sprat-font/main/webfonts/BBBSprat-ExtendedRegular.woff2"
+    },
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/BBB-sprat-font/main/webfonts/BBBSprat-Regular.woff2"
+    }
+   ],
+   "infos": {},
+   "lien": "https://github.com/coursweb/BBB-sprat-font",
+   "_ligne": "BBB Sprat ; 3.3_Sér_Réales ; github=https://github.com/coursweb/BBB-sprat-font/tree/main/webfonts"
+  },
+  {
+   "nom": "BBB Readme",
+   "classement": "3.1_Sér_Humanes",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/bbb-readme-font/main/webfonts/BBBReadMe-Regular.woff2"
+    },
+    {
+     "nom": "Semi Bold",
+     "poids": 600,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/bbb-readme-font/main/webfonts/BBBReadMe-SemiBold.woff2"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/bbb-readme-font/main/webfonts/BBBReadMe-Bold.woff2"
+    },
+    {
+     "nom": "Black",
+     "poids": 900,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/bbb-readme-font/main/webfonts/BBBReadMe-Black.woff2"
+    },
+    {
+     "nom": "Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/coursweb/bbb-readme-font/main/webfonts/BBBReadMe-Italic.woff2"
+    },
+    {
+     "nom": "Semi Bold Italic",
+     "poids": 600,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/coursweb/bbb-readme-font/main/webfonts/BBBReadMe-SemiBoldItalic.woff2"
+    },
+    {
+     "nom": "Bold Italic",
+     "poids": 700,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/coursweb/bbb-readme-font/main/webfonts/BBBReadMe-BoldItalic.woff2"
+    },
+    {
+     "nom": "Black Italic",
+     "poids": 900,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/coursweb/bbb-readme-font/main/webfonts/BBBReadMe-BlackItalic.woff2"
+    }
+   ],
+   "infos": {},
+   "lien": "https://github.com/coursweb/bbb-readme-font",
+   "_ligne": "BBB Readme ; 3.1_Sér_Humanes ; github=https://github.com/coursweb/bbb-readme-font/tree/main/webfonts"
+  },
+  {
+   "nom": "Ancial",
+   "classement": "2.1_Scr_Onciales",
+   "empattement": "autre",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/ancial-font/main/fonts/webfonts/Ancial-Regular.woff2"
+    }
+   ],
+   "infos": {},
+   "lien": "https://github.com/coursweb/ancial-font",
+   "_ligne": "Ancial ; 2.1_Scr_Onciales ; github=https://github.com/coursweb/ancial-font/tree/main/fonts/webfonts"
+  },
+  {
+   "nom": "Garabosse",
+   "classement": "3.2_Sér_Garaldes",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Gaillarde",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/garabosse-font/main/WEBFONTS/Garabosse-Gaillarde.woff2"
+    },
+    {
+     "nom": "Mignonne",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/garabosse-font/main/WEBFONTS/Garabosse-Mignonne.woff2"
+    },
+    {
+     "nom": "Nonpareille",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/garabosse-font/main/WEBFONTS/Garabosse-Nonpareille.woff2"
+    },
+    {
+     "nom": "Parangonne",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/garabosse-font/main/WEBFONTS/Garabosse-Parangonne.woff2"
+    },
+    {
+     "nom": "Perle",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/garabosse-font/main/WEBFONTS/Garabosse-Perle.woff2"
+    }
+   ],
+   "infos": {},
+   "lien": "https://github.com/coursweb/garabosse-font",
+   "_ligne": "Garabosse ; 3.2_Sér_Garaldes ; github=https://github.com/coursweb/garabosse-font/tree/main/WEBFONTS"
+  },
+  {
+   "nom": "Adelphe",
+   "classement": "3.2_Sér_Garaldes",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Floreal Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-FlorealRegular.woff2"
+    },
+    {
+     "nom": "Fructidor Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-FructidorRegular.woff2"
+    },
+    {
+     "nom": "Germinal Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-GerminalRegular.woff2"
+    },
+    {
+     "nom": "Floreal Semi Bold",
+     "poids": 600,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-FlorealSemiBold.woff2"
+    },
+    {
+     "nom": "Fructidor Semi Bold",
+     "poids": 600,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-FructidorSemiBold.woff2"
+    },
+    {
+     "nom": "Germinal Semi Bold",
+     "poids": 600,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-GerminalSemiBold.woff2"
+    },
+    {
+     "nom": "Floreal Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-FlorealBold.woff2"
+    },
+    {
+     "nom": "Fructidor Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-FructidorBold.woff2"
+    },
+    {
+     "nom": "Germinal Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-GerminalBold.woff2"
+    },
+    {
+     "nom": "Floreal Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-FlorealItalic.woff2"
+    },
+    {
+     "nom": "Fructidor Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-FructidorItalic.woff2"
+    },
+    {
+     "nom": "Germinal Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-GerminalItalic.woff2"
+    },
+    {
+     "nom": "Floreal Semi Bold Italic",
+     "poids": 600,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-FlorealSemiBoldItalic.woff2"
+    },
+    {
+     "nom": "Fructidor Semi Bold Italic",
+     "poids": 600,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-FructidorSemiBoldItalic.woff2"
+    },
+    {
+     "nom": "Germinal Semi Bold Italic",
+     "poids": 600,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-GerminalSemiBoldItalic.woff2"
+    },
+    {
+     "nom": "Floreal Bold Italic",
+     "poids": 700,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-FlorealBoldItalic.woff2"
+    },
+    {
+     "nom": "Fructidor Bold Italic",
+     "poids": 700,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-FructidorBoldItalic.woff2"
+    },
+    {
+     "nom": "Germinal Bold Italic",
+     "poids": 700,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-GerminalBoldItalic.woff2"
+    }
+   ],
+   "infos": {},
+   "lien": "https://github.com/coursweb/adelphe-font",
+   "_ligne": "Adelphe ; 3.2_Sér_Garaldes ; github=https://github.com/coursweb/adelphe-font/tree/main/webfonts"
+  },
+  {
    "nom": "Basteleur",
    "classement": "6_Exp",
    "empattement": "autre",
