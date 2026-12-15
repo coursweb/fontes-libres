@@ -3996,7 +3996,7 @@
   },
   {
    "nom": "LibertineSuper",
-   "classement": null,
+   "classement": "6_Exp",
    "empattement": "sans",
    "licence": "Lib",
    "mono": false,
@@ -4047,7 +4047,7 @@
    ],
    "infos": {},
    "lien": "https://github.com/noirblancrouge/LibertineSuper",
-   "_ligne": "LibertineSuper ; sans ; github=https://github.com/noirblancrouge/LibertineSuper/tree/master/fonts/webfonts"
+   "_ligne": "LibertineSuper ; 6_Exp ; sans ; github=https://github.com/noirblancrouge/LibertineSuper/tree/master/fonts/webfonts"
   },
   {
    "nom": "Panamera",
