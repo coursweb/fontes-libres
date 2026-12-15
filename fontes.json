@@ -289,7 +289,7 @@
     "licence_url": "http://scripts.sil.org/OFL",
     "site": "https://rsms.me/",
     "site_designer": "https://rsms.me/",
-    "glyphes": 2937
+    "glyphes": 2901
    },
    "lien": "https://github.com/rsms/inter",
    "_ligne": "Inter ; 5.1_Sans_Grotesques ; github=https://github.com/rsms/inter/tree/master/docs/font-files ; fichiers=^InterVariable"
@@ -2926,7 +2926,17 @@
      "fichier": "https://raw.githubusercontent.com/vercel/geist-font/main/fonts/GeistSerif/webfonts/GeistSerif-Triangle.woff2"
     }
    ],
-   "infos": {},
+   "infos": {
+    "designer": "WORDMARK, Mark Davis, Andrés Briganti, Evil Rabbit",
+    "fabricant": "WORDMARK, Vercel, Mark Davis, Andrés Briganti",
+    "version": "Version 1.003",
+    "copyright": "Copyright 2026 The Geist Project Authors (https://github.com/vercel/geist-font)",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+    "licence_url": "https://openfontlicense.org",
+    "site": "https://wordmark.nyc",
+    "site_designer": "https://wordmark.nyc",
+    "glyphes": 898
+   },
    "lien": "https://github.com/vercel/geist-font",
    "_ligne": "Geist Serif ; 3.3_Sér_Réales ; github=https://github.com/vercel/geist-font/tree/main/fonts/GeistSerif/webfonts ; fichiers=^GeistSerif-"
   },
@@ -3010,7 +3020,17 @@
      "fichier": "https://raw.githubusercontent.com/coursweb/faune-font/main/Webfonts/Webfonts/woff2/Faune-Display_Bold_Italic.woff2"
     }
    ],
-   "infos": {},
+   "infos": {
+    "designer": "Alice Savoie",
+    "fabricant": "Centre national des arts plastiques",
+    "version": "Version 1.000;PS 1.0;hotconv 1.0.88;makeotf.lib2.5.647800",
+    "copyright": "Alice Savoie. Le caractere Faune est une commande du Centre national des arts plastiques.",
+    "licence": "CC BY-ND 4.0",
+    "licence_url": "https://creativecommons.org/",
+    "site": "http://www.cnap.fr",
+    "site_designer": "http://www.frenchtype.com",
+    "glyphes": 652
+   },
    "lien": "https://github.com/coursweb/faune-font",
    "_ligne": "Faune ; 5.2_Sans_Humanistes ; github=https://github.com/coursweb/faune-font/tree/main/Webfonts/Webfonts/woff2"
   },
@@ -3178,7 +3198,13 @@
      "fichier": "https://raw.githubusercontent.com/rubjo/victor-mono/master/dist/woff2/VictorMono-BoldItalic.woff2"
     }
    ],
-   "infos": {},
+   "infos": {
+    "designer": "Rune Bjørnerås",
+    "version": "Version 1.560;hotconv 1.0.109;makeotfexe 2.5.65596",
+    "copyright": "Copyright © 2024 by Rune Bjørnerås. All rights reserved.",
+    "site_designer": "rubjo.github.io/victor-mono",
+    "glyphes": 1436
+   },
    "lien": "https://github.com/rubjo/victor-mono",
    "_ligne": "Victor Mono ; 5.1_Sans_Grotesques ; mono ; github=https://github.com/rubjo/victor-mono/tree/master/dist/woff2"
   },
@@ -3445,7 +3471,11 @@
      ]
     }
    ],
-   "infos": {},
+   "infos": {
+    "version": "Version 1.085",
+    "copyright": "Copyright 2019 The Recursive Project Authors (github.com/arrowtype/recursive)",
+    "glyphes": 342
+   },
    "lien": "https://github.com/arrowtype/recursive",
    "_ligne": "Recursive ; 5.1_Sans_Grotesques ; github=https://github.com/arrowtype/recursive/blob/main/fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_variable/Recursive_VF_1.085--subset-GF_latin_basic.woff2 ; axes=https://github.com/arrowtype/recursive/blob/main/fonts/ArrowType-Recursive-1.085/Recursive_Desktop/Recursive_VF_1.085.ttf"
   },
@@ -3685,6 +3715,8 @@
      "fichier": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/woff2/iosevka-slab-heavyitalic.woff2"
     }
    ],
+   "infos": {},
+   "lien": "https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/iosevka-slab.css",
    "_ligne": "Iosevka Slab ; 4.2_Slab_Monos ; css=https://cdnjs.cloudflare.com/ajax/libs/Iosevka/11.1.1/iosevka-slab/iosevka-slab.css"
   },
   {
@@ -3963,7 +3995,14 @@
      "poids": 400,
      "italique": false,
      "fichier": "https://raw.githubusercontent.com/noirblancrouge/LilGrotesk/master/fonts/webfonts/LilGrotesk%5Bwght%5D.woff2",
-     "axes": []
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
     },
     {
      "nom": "Medium",
@@ -3990,7 +4029,17 @@
      "fichier": "https://raw.githubusercontent.com/noirblancrouge/LilGrotesk/master/fonts/webfonts/LilGrotesk-Heavy.woff2"
     }
    ],
-   "infos": {},
+   "infos": {
+    "designer": "Bastien Sozeau",
+    "fabricant": "NBR — Bastien Sozeau",
+    "version": "Version 4.002; ttfautohint (v1.8.4.7-5d5b)",
+    "copyright": "Copyright 2023 The LilGrotesk Project Authors (https://github.com/noirblancrouge)",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+    "licence_url": "https://openfontlicense.org",
+    "site": "https://noirblancrouge.com",
+    "site_designer": "https://noirblancrouge.com",
+    "glyphes": 1148
+   },
    "lien": "https://github.com/noirblancrouge/LilGrotesk",
    "_ligne": "Lil Grotesk ; 5.1_Sans_Grotesques ; github=https://github.com/noirblancrouge/LilGrotesk/tree/master/fonts/webfonts"
   },
@@ -4024,7 +4073,14 @@
      "poids": 400,
      "italique": false,
      "fichier": "https://raw.githubusercontent.com/noirblancrouge/LibertineSuper/master/fonts/webfonts/Libertine-Super%5Bwght%5D.woff2",
-     "axes": []
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
     },
     {
      "nom": "Medium",
@@ -4045,7 +4101,17 @@
      "fichier": "https://raw.githubusercontent.com/noirblancrouge/LibertineSuper/master/fonts/webfonts/LibertineSuper-Black.woff2"
     }
    ],
-   "infos": {},
+   "infos": {
+    "designer": "Bastien Sozeau",
+    "fabricant": "NBR — Bastien Sozeau",
+    "version": "Version 2.004",
+    "copyright": "Copyright 2023 The Libertine Super Project Authors (https://github.com/noirblancrouge)",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+    "licence_url": "https://openfontlicense.org",
+    "site": "https://noirblancrouge.com",
+    "site_designer": "https://noirblancrouge.com",
+    "glyphes": 1823
+   },
    "lien": "https://github.com/noirblancrouge/LibertineSuper",
    "_ligne": "LibertineSuper ; 6_Exp ; sans ; github=https://github.com/noirblancrouge/LibertineSuper/tree/master/fonts/webfonts"
   },
@@ -4079,7 +4145,14 @@
      "poids": 400,
      "italique": false,
      "fichier": "https://raw.githubusercontent.com/noirblancrouge/Panamera/master/fonts/webfonts/Panamera%5Bwght%5D.woff2",
-     "axes": []
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 100.0,
+       "max": 900.0,
+       "defaut": 400
+      }
+     ]
     },
     {
      "nom": "Medium",
@@ -4100,7 +4173,17 @@
      "fichier": "https://raw.githubusercontent.com/noirblancrouge/Panamera/master/fonts/webfonts/Panamera-Black.woff2"
     }
    ],
-   "infos": {},
+   "infos": {
+    "designer": "Bastien Sozeau",
+    "fabricant": "NBR — Bastien Sozeau",
+    "version": "Version 3.004; ttfautohint (v1.8.4.7-5d5b)",
+    "copyright": "Copyright 2023 The Panamera Project Authors (https://github.com/noirblancrouge)",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+    "licence_url": "https://openfontlicense.org",
+    "site": "https://noirblancrouge.com",
+    "site_designer": "https://noirblancrouge.com",
+    "glyphes": 1100
+   },
    "lien": "https://github.com/noirblancrouge/Panamera",
    "_ligne": "Panamera ; 5.1_Sans_Grotesques ; github=https://github.com/noirblancrouge/Panamera/tree/master/fonts/webfonts"
   },
@@ -4124,7 +4207,17 @@
      "fichier": "https://raw.githubusercontent.com/noirblancrouge/Formera/master/fonts/webfonts/Formera-Regular.woff2"
     }
    ],
-   "infos": {},
+   "infos": {
+    "designer": "Bastien Sozeau",
+    "fabricant": "NBR — Bastien Sozeau",
+    "version": "Version 3.010; ttfautohint (v1.8.4.7-5d5b)",
+    "copyright": "Copyright 2023 The Formera Project Authors (https://github.com/noirblancrouge/Formera)",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+    "licence_url": "https://openfontlicense.org",
+    "site": "https://noirblancrouge.com",
+    "site_designer": "https://noirblancrouge.com",
+    "glyphes": 1069
+   },
    "lien": "https://github.com/noirblancrouge/Formera",
    "_ligne": "Formera ; 5.1_Sans_Grotesques ; github=https://github.com/noirblancrouge/Formera/tree/master/fonts/webfonts"
   },
@@ -4152,7 +4245,14 @@
      "poids": 400,
      "italique": false,
      "fichier": "https://raw.githubusercontent.com/noirblancrouge/YoungSerif/master/fonts/webfonts/Young-Serif%5Bwght%5D.woff2",
-     "axes": []
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 700.0,
+       "defaut": 400
+      }
+     ]
     },
     {
      "nom": "Medium",
@@ -4183,7 +4283,14 @@
      "poids": 400,
      "italique": true,
      "fichier": "https://raw.githubusercontent.com/noirblancrouge/YoungSerif/master/fonts/webfonts/Young-Serif-Italic%5Bwght%5D.woff2",
-     "axes": []
+     "axes": [
+      {
+       "tag": "wght",
+       "min": 300.0,
+       "max": 700.0,
+       "defaut": 400
+      }
+     ]
     },
     {
      "nom": "Medium Italic",
@@ -4198,7 +4305,17 @@
      "fichier": "https://raw.githubusercontent.com/noirblancrouge/YoungSerif/master/fonts/webfonts/YoungSerif-BoldItalic.woff2"
     }
    ],
-   "infos": {},
+   "infos": {
+    "designer": "Bastien Sozeau",
+    "fabricant": "NBR — Bastien Sozeau",
+    "version": "Version 6.002",
+    "copyright": "Copyright 2023 The Young Serif Project Authors (https://github.com/noirblancrouge/YoungSerif)",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+    "licence_url": "https://openfontlicense.org",
+    "site": "https://noirblancrouge.com",
+    "site_designer": "https://noirblancrouge.com",
+    "glyphes": 1518
+   },
    "lien": "https://github.com/noirblancrouge/YoungSerif",
    "_ligne": "Young Serif ; 3.2_Sér_Garaldes ; github=https://github.com/noirblancrouge/YoungSerif/tree/master/fonts/webfonts"
   },
@@ -4240,7 +4357,17 @@
      "fichier": "https://raw.githubusercontent.com/greyscalepress/Manifont-Grotesk/master/fontes/Webfont/woff/ManifontGroteskBoldItalic-webfont.woff"
     }
    ],
-   "infos": {},
+   "infos": {
+    "designer": "Alexandre Liziard and Etienne Ozeray",
+    "fabricant": "Alexandre Liziard and Etienne Ozeray",
+    "version": "Version 001.001",
+    "copyright": "Copyright (c) 2015 by interstices.io. All rights reserved.",
+    "licence": "Copyright (c) 2015, interstices.io,with Reserved Font Name Vremena Grotesk Bold.This Font Software is licensed under the SIL Open Font License, Version 1.1.This license is copied below, and is also available with a FAQ at:http://scripts.sil.org/OFL-----------------------------------------------------------SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007--------------------------------------…",
+    "licence_url": "http://scripts.sil.org/OFL",
+    "site_designer": "http://interstices.io",
+    "description": "Copyright (c) 2015 by interstices.io. All rights reserved.",
+    "glyphes": 217
+   },
    "lien": "https://github.com/greyscalepress/Manifont-Grotesk",
    "_ligne": "Manifont Grotesk ; 6_Exp ; github=https://github.com/greyscalepress/Manifont-Grotesk/tree/master/fontes/Webfont/woff"
   },
@@ -4282,7 +4409,17 @@
      "fichier": "https://raw.githubusercontent.com/coursweb/nudles-font/main/webfonts/Nudles-Bold.woff2"
     }
    ],
-   "infos": {},
+   "infos": {
+    "designer": "Max Lillo (Glyphs inclusives)",
+    "fabricant": "Daytona Mess (Anne-Dauphine Borione)",
+    "version": "Version 1.000",
+    "copyright": "Daytona Mess (Anne-Dauphine Borione)",
+    "licence": "CUTE",
+    "licence_url": "https://genderfluid.space/documents/2024_BBB_CUTE_FR.pdf",
+    "site": "https://maxlilllo.tumblr.com",
+    "site_designer": "http://daytonamess.com",
+    "glyphes": 506
+   },
    "lien": "https://github.com/coursweb/nudles-font",
    "_ligne": "Nudles ; 6_Exp ; github=https://github.com/coursweb/nudles-font/tree/main/webfonts"
   },
@@ -4348,7 +4485,13 @@
      "fichier": "https://raw.githubusercontent.com/coursweb/BBB-sprat-font/main/webfonts/BBBSprat-Regular.woff2"
     }
    ],
-   "infos": {},
+   "infos": {
+    "designer": "Ethan Nakache + Eugénie Bidaut & Julie Patard",
+    "fabricant": "Ethan Nakache",
+    "version": "Version 1.000;Glyphs 3.2 (3177)",
+    "description": "BBB Sprat. Ajout de glyphes non-binaires par la collective Bye Bye Binary (Eugénie Bidaut, Julie Patard) pour l’identité graphique réalisée par Kidnap Your Designer (Camille Circlude, Esther Poch) pour le FAME, Festival where Arts Meet Empowerment, Bruxelles 2022.",
+    "glyphes": 291
+   },
    "lien": "https://github.com/coursweb/BBB-sprat-font",
    "_ligne": "BBB Sprat ; 3.3_Sér_Réales ; github=https://github.com/coursweb/BBB-sprat-font/tree/main/webfonts"
   },
@@ -4408,7 +4551,13 @@
      "fichier": "https://raw.githubusercontent.com/coursweb/bbb-readme-font/main/webfonts/BBBReadMe-BlackItalic.woff2"
     }
    ],
-   "infos": {},
+   "infos": {
+    "designer": "Eugénie Bidaut, Ludi Loiseau & Clara Sambot",
+    "fabricant": "Bye Bye Binary",
+    "version": "Version 1.000;Glyphs 3.5 (3517)",
+    "copyright": "Bye Bye Binary, 2025. All rights reserved.",
+    "glyphes": 654
+   },
    "lien": "https://github.com/coursweb/bbb-readme-font",
    "_ligne": "BBB Readme ; 3.1_Sér_Humanes ; github=https://github.com/coursweb/bbb-readme-font/tree/main/webfonts"
   },
@@ -4426,7 +4575,16 @@
      "fichier": "https://raw.githubusercontent.com/coursweb/ancial-font/main/fonts/webfonts/Ancial-Regular.woff2"
     }
    ],
-   "infos": {},
+   "infos": {
+    "designer": "Daytona Mess (Anne-Dauphine Borione)",
+    "fabricant": "Daytona Mess (Anne-Dauphine Borione)",
+    "version": "Version 1.000;Glyphs 3.2 (3192)",
+    "copyright": "Daytona Mess (Anne-Dauphine Borione)",
+    "licence": "SIL OFLCopyright (c) 2022 VTF Type FoundryPermission is hereby granted, free of charge, to any person obtaining a copyof this software and associated documentation files (the \"Software\"), to dealin the Software without restriction, including without limitation the rightsto use, copy, modify, merge, publish, distribute, sublicense, and/or sellcopies of the Software, and to permit persons to whom…",
+    "site": "http://daytonamess.com/",
+    "site_designer": "http://daytonamess.com/",
+    "glyphes": 384
+   },
    "lien": "https://github.com/coursweb/ancial-font",
    "_ligne": "Ancial ; 2.1_Scr_Onciales ; github=https://github.com/coursweb/ancial-font/tree/main/fonts/webfonts"
   },
@@ -4468,7 +4626,13 @@
      "fichier": "https://raw.githubusercontent.com/coursweb/garabosse-font/main/WEBFONTS/Garabosse-Perle.woff2"
     }
    ],
-   "infos": {},
+   "infos": {
+    "designer": "Lucie Bouchet, Margaux Clerc, Titouan Collet, Clara Coutanceau, Noémie Doussaud, Paul Fleury, Justine Grandpierre, Garance Hebrard, Alice Laurichesse, Lolita Moreau, Pauline Mousain, Zoé Raude, Pome Saint-Bonnet et Benjamin Gomez",
+    "fabricant": "U+270D (EESAB)",
+    "version": "Version 1.000",
+    "site": "https://u270d.eesab.fr",
+    "glyphes": 274
+   },
    "lien": "https://github.com/coursweb/garabosse-font",
    "_ligne": "Garabosse ; 3.2_Sér_Garaldes ; github=https://github.com/coursweb/garabosse-font/tree/main/WEBFONTS"
   },
@@ -4588,7 +4752,16 @@
      "fichier": "https://raw.githubusercontent.com/coursweb/adelphe-font/main/webfonts/Adelphe-GerminalBoldItalic.woff2"
     }
    ],
-   "infos": {},
+   "infos": {
+    "designer": "Eugénie Bidaut",
+    "fabricant": "Bye Bye Binary",
+    "version": "Version 1.000;Glyphs 3.3 (3316)",
+    "copyright": "Eugénie Bidaut. All rights reserved.",
+    "licence": "BBB CUTE",
+    "site": "https://typotheque.byebyebinary.space",
+    "site_designer": "http://xn--eugniebidaut-deb.eu/",
+    "glyphes": 408
+   },
    "lien": "https://github.com/coursweb/adelphe-font",
    "_ligne": "Adelphe ; 3.2_Sér_Garaldes ; github=https://github.com/coursweb/adelphe-font/tree/main/webfonts"
   },
@@ -4606,7 +4779,10 @@
      "fichier": "https://raw.githubusercontent.com/coursweb/DINdong-font/main/webfonts/DINdong.woff2"
     }
    ],
-   "infos": {},
+   "infos": {
+    "version": "Version 1.000;Glyphs 3.2 (3241)",
+    "glyphes": 395
+   },
    "lien": "https://github.com/coursweb/DINdong-font",
    "_ligne": "DINdong ; 5.3_Sans_Géométriques ; github=https://github.com/coursweb/DINdong-font/tree/main/webfonts"
   },
@@ -4624,7 +4800,11 @@
      "fichier": "https://raw.githubusercontent.com/coursweb/cirruscumulus-font/main/fonts/CirrusCumulus.woff"
     }
    ],
-   "infos": {},
+   "infos": {
+    "version": "Version 1.000;PS 001.000;hotconv 1.0.70;makeotf.lib2.5.58329",
+    "copyright": "LICENCE SIL OPEN FONT (OFL-1.1)Copyright (c), 16/05/2020, detenteurice des droits d'auteure Clara Sambot, @clara_sambot, clarasambot@gmail.com, avec nom de police reserve CirrusCumulusCe logiciel de police est sous licence SIL Open Font License, version 1.1.Cette licence est copiee ci-dessous et est egalement disponible avec une FAQ sur: http://scripts.sil.org/OFL",
+    "glyphes": 232
+   },
    "lien": "https://github.com/coursweb/cirruscumulus-font",
    "_ligne": "CirrusCumulus ; 6_Exp ; github=https://github.com/coursweb/cirruscumulus-font/tree/main/fonts"
   },
@@ -4648,7 +4828,12 @@
      "fichier": "https://raw.githubusercontent.com/coursweb/basteleur-font/main/fonts/webfonts/Basteleur-Bold.woff2"
     }
    ],
-   "infos": {},
+   "infos": {
+    "version": "Version 1.300;Glyphs 3.2 (3192)",
+    "copyright": "None",
+    "site_designer": "www.keussel.studio",
+    "glyphes": 493
+   },
    "lien": "https://github.com/coursweb/basteleur-font",
    "_ligne": "Basteleur ; 6_Exp ; github=https://github.com/coursweb/basteleur-font/tree/main/fonts/webfonts"
   },
@@ -4690,7 +4875,15 @@
      "fichier": "https://raw.githubusercontent.com/coursweb/compagnon-font/main/fonts/webfonts/Compagnon-Italic.woff2"
     }
    ],
-   "infos": {},
+   "infos": {
+    "designer": "Chloé Lozano",
+    "fabricant": "Velvetyne Type Foundry",
+    "version": "Version 1.000",
+    "copyright": "2018 - Chloé Lozano",
+    "site": "http://velvetyne.fr",
+    "site_designer": "http://chloelozano.fr",
+    "glyphes": 241
+   },
    "lien": "https://github.com/coursweb/compagnon-font",
    "_ligne": "Compagnon ; sans ; 5.1_Sans_Grotesques ; mono ; github=https://github.com/coursweb/compagnon-font/tree/main/fonts/webfonts"
   },
@@ -4726,7 +4919,14 @@
      "fichier": "https://raw.githubusercontent.com/coursweb/millimetre-font/main/fonts/webfonts/woff2/Millimetre-Extrablack_web.woff2"
     }
    ],
-   "infos": {},
+   "infos": {
+    "designer": "Jérémy Landes",
+    "version": "Version 0.000;PS 0.0;hotconv 1.0.88;makeotf.lib2.5.647800",
+    "copyright": "Jérémy Landes",
+    "licence": "Copyright (c) 2016, Jérémy Landes (triple@jjllnn.fr),with Reserved Font Name Millimetre.This Font Software is licensed under the SIL Open Font License, Version 1.1.This license is copied below, and is also available with a FAQ at:http://scripts.sil.org/OFL-----------------------------------------------------------SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007------------------------------…",
+    "site_designer": "http://jjllnn.fr",
+    "glyphes": 493
+   },
    "lien": "https://github.com/coursweb/millimetre-font",
    "_ligne": "Millimetre ; 5.3_Sans_Géométriques ; github=https://github.com/coursweb/millimetre-font/tree/main/fonts/webfonts/woff2"
   }
