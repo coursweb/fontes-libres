@@ -4203,6 +4203,90 @@
    "_ligne": "Young Serif ; 3.2_Sér_Garaldes ; github=https://github.com/noirblancrouge/YoungSerif/tree/master/fonts/webfonts"
   },
   {
+   "nom": "Manifont Grotesk",
+   "classement": "6_Exp",
+   "empattement": "autre",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Book",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/greyscalepress/Manifont-Grotesk/master/fontes/Webfont/woff/ManifontGroteskBook-webfont.woff"
+    },
+    {
+     "nom": "Book Dot",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/greyscalepress/Manifont-Grotesk/master/fontes/Webfont/woff/ManifontGroteskBookDot-webfont.woff"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/greyscalepress/Manifont-Grotesk/master/fontes/Webfont/woff/ManifontGroteskBold-webfont.woff"
+    },
+    {
+     "nom": "Book Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/greyscalepress/Manifont-Grotesk/master/fontes/Webfont/woff/ManifontGroteskBookItalic-webfont.woff"
+    },
+    {
+     "nom": "Bold Italic",
+     "poids": 700,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/greyscalepress/Manifont-Grotesk/master/fontes/Webfont/woff/ManifontGroteskBoldItalic-webfont.woff"
+    }
+   ],
+   "infos": {},
+   "lien": "https://github.com/greyscalepress/Manifont-Grotesk",
+   "_ligne": "Manifont Grotesk ; 6_Exp ; github=https://github.com/greyscalepress/Manifont-Grotesk/tree/master/fontes/Webfont/woff"
+  },
+  {
+   "nom": "Nudles",
+   "classement": "6_Exp",
+   "empattement": "autre",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Hairline",
+     "poids": 100,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/nudles-font/main/webfonts/Nudles-Hairline.woff2"
+    },
+    {
+     "nom": "Thin",
+     "poids": 100,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/nudles-font/main/webfonts/Nudles-Thin.woff2"
+    },
+    {
+     "nom": "Fat",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/nudles-font/main/webfonts/Nudles-Fat.woff2"
+    },
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/nudles-font/main/webfonts/Nudles-Regular.woff2"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/nudles-font/main/webfonts/Nudles-Bold.woff2"
+    }
+   ],
+   "infos": {},
+   "lien": "https://github.com/coursweb/nudles-font",
+   "_ligne": "Nudles ; 6_Exp ; github=https://github.com/coursweb/nudles-font/tree/main/webfonts"
+  },
+  {
    "nom": "Basteleur",
    "classement": "6_Exp",
    "empattement": "autre",
