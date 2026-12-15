@@ -4593,6 +4593,42 @@
    "_ligne": "Adelphe ; 3.2_Sér_Garaldes ; github=https://github.com/coursweb/adelphe-font/tree/main/webfonts"
   },
   {
+   "nom": "DINdong",
+   "classement": "5.3_Sans_Géométriques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/DINdong-font/main/webfonts/DINdong.woff2"
+    }
+   ],
+   "infos": {},
+   "lien": "https://github.com/coursweb/DINdong-font",
+   "_ligne": "DINdong ; 5.3_Sans_Géométriques ; github=https://github.com/coursweb/DINdong-font/tree/main/webfonts"
+  },
+  {
+   "nom": "CirrusCumulus",
+   "classement": "6_Exp",
+   "empattement": "autre",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/coursweb/cirruscumulus-font/main/fonts/CirrusCumulus.woff"
+    }
+   ],
+   "infos": {},
+   "lien": "https://github.com/coursweb/cirruscumulus-font",
+   "_ligne": "CirrusCumulus ; 6_Exp ; github=https://github.com/coursweb/cirruscumulus-font/tree/main/fonts"
+  },
+  {
    "nom": "Basteleur",
    "classement": "6_Exp",
    "empattement": "autre",
@@ -4603,18 +4639,18 @@
      "nom": "Moonlight",
      "poids": 300,
      "italique": false,
-     "fichier": "fonts/Basteleur/fonts/webfonts/Basteleur-Moonlight.woff2"
+     "fichier": "https://raw.githubusercontent.com/coursweb/basteleur-font/main/fonts/webfonts/Basteleur-Moonlight.woff2"
     },
     {
      "nom": "Bold",
      "poids": 700,
      "italique": false,
-     "fichier": "fonts/Basteleur/fonts/webfonts/Basteleur-Bold.woff2"
+     "fichier": "https://raw.githubusercontent.com/coursweb/basteleur-font/main/fonts/webfonts/Basteleur-Bold.woff2"
     }
    ],
    "infos": {},
-   "lien": "https://github.com/coursweb/fontes-libres/tree/main/fonts/Basteleur",
-   "_ligne": "Basteleur ; 6_Exp"
+   "lien": "https://github.com/coursweb/basteleur-font",
+   "_ligne": "Basteleur ; 6_Exp ; github=https://github.com/coursweb/basteleur-font/tree/main/fonts/webfonts"
   },
   {
    "nom": "Compagnon",
@@ -4627,42 +4663,36 @@
      "nom": "Light",
      "poids": 300,
      "italique": false,
-     "fichier": "fonts/Compagnon/fonts/webfonts/Compagnon-Light.woff2"
+     "fichier": "https://raw.githubusercontent.com/coursweb/compagnon-font/main/fonts/webfonts/Compagnon-Light.woff2"
     },
     {
      "nom": "Roman",
      "poids": 400,
      "italique": false,
-     "fichier": "fonts/Compagnon/fonts/webfonts/Compagnon-Roman.woff2"
+     "fichier": "https://raw.githubusercontent.com/coursweb/compagnon-font/main/fonts/webfonts/Compagnon-Roman.woff2"
     },
     {
      "nom": "Medium",
      "poids": 500,
      "italique": false,
-     "fichier": "fonts/Compagnon/fonts/webfonts/Compagnon-Medium.woff2"
+     "fichier": "https://raw.githubusercontent.com/coursweb/compagnon-font/main/fonts/webfonts/Compagnon-Medium.woff2"
     },
     {
      "nom": "Bold",
      "poids": 700,
      "italique": false,
-     "fichier": "fonts/Compagnon/fonts/webfonts/Compagnon-Bold.woff2"
-    },
-    {
-     "nom": "Light Italic",
-     "poids": 300,
-     "italique": true,
-     "fichier": "fonts/Compagnon/fonts/Compagnon-LightItalic.otf"
+     "fichier": "https://raw.githubusercontent.com/coursweb/compagnon-font/main/fonts/webfonts/Compagnon-Bold.woff2"
     },
     {
      "nom": "Italic",
      "poids": 400,
      "italique": true,
-     "fichier": "fonts/Compagnon/fonts/webfonts/Compagnon-Italic.woff2"
+     "fichier": "https://raw.githubusercontent.com/coursweb/compagnon-font/main/fonts/webfonts/Compagnon-Italic.woff2"
     }
    ],
    "infos": {},
-   "lien": "https://github.com/coursweb/fontes-libres/tree/main/fonts/Compagnon",
-   "_ligne": "Compagnon ; sans ; 5.1_Sans_Grotesques ; mono"
+   "lien": "https://github.com/coursweb/compagnon-font",
+   "_ligne": "Compagnon ; sans ; 5.1_Sans_Grotesques ; mono ; github=https://github.com/coursweb/compagnon-font/tree/main/fonts/webfonts"
   },
   {
    "nom": "Millimetre",
@@ -4675,30 +4705,30 @@
      "nom": "Light",
      "poids": 300,
      "italique": false,
-     "fichier": "fonts/Millimetre/fonts/webfonts/Light/Millimetre-Light_web.woff2"
+     "fichier": "https://raw.githubusercontent.com/coursweb/millimetre-font/main/fonts/webfonts/woff2/Millimetre-Light_web.woff2"
     },
     {
      "nom": "Regular",
      "poids": 400,
      "italique": false,
-     "fichier": "fonts/Millimetre/fonts/webfonts/Regular/Millimetre-Regular_web.woff2"
+     "fichier": "https://raw.githubusercontent.com/coursweb/millimetre-font/main/fonts/webfonts/woff2/Millimetre-Regular_web.woff2"
     },
     {
      "nom": "Bold",
      "poids": 700,
      "italique": false,
-     "fichier": "fonts/Millimetre/fonts/webfonts/Bold/Millimetre-Bold_web.woff2"
+     "fichier": "https://raw.githubusercontent.com/coursweb/millimetre-font/main/fonts/webfonts/woff2/Millimetre-Bold_web.woff2"
     },
     {
      "nom": "Extrablack",
      "poids": 900,
      "italique": false,
-     "fichier": "fonts/Millimetre/fonts/webfonts/Extrablack/Millimetre-Extrablack_web.woff2"
+     "fichier": "https://raw.githubusercontent.com/coursweb/millimetre-font/main/fonts/webfonts/woff2/Millimetre-Extrablack_web.woff2"
     }
    ],
    "infos": {},
-   "lien": "https://github.com/coursweb/fontes-libres/tree/main/fonts/Millimetre",
-   "_ligne": "Millimetre ; 5.3_Sans_Géométriques"
+   "lien": "https://github.com/coursweb/millimetre-font",
+   "_ligne": "Millimetre ; 5.3_Sans_Géométriques ; github=https://github.com/coursweb/millimetre-font/tree/main/fonts/webfonts/woff2"
   }
  ]
 }
