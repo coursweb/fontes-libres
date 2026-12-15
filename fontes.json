@@ -50,6 +50,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Tyler Finck",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2022-03-02",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/anybody"
+   },
+   "lien": "https://fonts.google.com/specimen/Anybody",
    "_ligne": "Anybody ; 5.1_Sans_Grotesques"
   },
   {
@@ -168,6 +176,14 @@
      "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/Barlow-BlackItalic.ttf"
     }
    ],
+   "infos": {
+    "designer": "Jeremy Tribby",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2017-10-26",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/barlow"
+   },
+   "lien": "https://fonts.google.com/specimen/Barlow",
    "_ligne": "Barlow ; 5.1_Sans_Grotesques"
   },
   {
@@ -206,6 +222,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Familjen STHLM AB",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2022-03-02",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/familjengrotesk"
+   },
+   "lien": "https://fonts.google.com/specimen/Familjen+Grotesk",
    "_ligne": "Familjen Grotesk ; 5.1_Sans_Grotesques"
   },
   {
@@ -256,6 +280,18 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Rasmus Andersson",
+    "fabricant": "rsms",
+    "version": "Version 4.001;git-9221beed3",
+    "copyright": "Copyright 2016 The Inter Project Authors",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+    "licence_url": "http://scripts.sil.org/OFL",
+    "site": "https://rsms.me/",
+    "site_designer": "https://rsms.me/",
+    "glyphes": 2937
+   },
+   "lien": "https://github.com/rsms/inter",
    "_ligne": "Inter ; 5.1_Sans_Grotesques ; github=https://github.com/rsms/inter/tree/master/docs/font-files ; fichiers=^InterVariable"
   },
   {
@@ -294,6 +330,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "USWDS, Dan Williams, Pablo Impallari, Rodrigo Fuenzalida",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2019-06-07",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/publicsans"
+   },
+   "lien": "https://fonts.google.com/specimen/Public+Sans",
    "_ligne": "Public Sans ; 5.1_Sans_Grotesques"
   },
   {
@@ -332,6 +376,18 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Bakken & Baeck AS, Henrik Kongsvoll",
+    "fabricant": "Schibsted ASA",
+    "version": "Version 1.100;gftools[0.9.25]",
+    "copyright": "Copyright 2023 The Schibsted-Grotesk Project Authors (https://github.com/schibsted/schibsted-grotesk)",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+    "licence_url": "https://scripts.sil.org/OFL",
+    "site": "https://schibsted.com",
+    "site_designer": "https://bakkenbaeck.com",
+    "glyphes": 583
+   },
+   "lien": "https://github.com/schibsted/schibsted-grotesk",
    "_ligne": "Schibsted Grotesk ; 5.1_Sans_Grotesques ; github=https://github.com/schibsted/schibsted-grotesk/tree/main/fonts/variable"
   },
   {
@@ -370,6 +426,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Andreas Rasmussen",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2022-06-09",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/albertsans"
+   },
+   "lien": "https://fonts.google.com/specimen/Albert+Sans",
    "_ligne": "Albert Sans ; 5.3_Sans_Géométriques"
   },
   {
@@ -408,6 +472,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Tyler Finck, ETC",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2020-06-26",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/epilogue"
+   },
+   "lien": "https://fonts.google.com/specimen/Epilogue",
    "_ligne": "Epilogue ; 5.3_Sans_Géométriques"
   },
   {
@@ -446,6 +518,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Erik Kennedy",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2022-07-21",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/figtree"
+   },
+   "lien": "https://fonts.google.com/specimen/Figtree",
    "_ligne": "Figtree ; 5.3_Sans_Géométriques"
   },
   {
@@ -484,6 +564,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Owen Earl",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2020-02-11",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/jost"
+   },
+   "lien": "https://fonts.google.com/specimen/Jost",
    "_ligne": "Jost ; 5.3_Sans_Géométriques"
   },
   {
@@ -522,6 +610,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Tokotype",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2022-03-24",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/plusjakartasans"
+   },
+   "lien": "https://fonts.google.com/specimen/Plus+Jakarta+Sans",
    "_ligne": "Plus Jakarta Sans ; 5.3_Sans_Géométriques"
   },
   {
@@ -556,6 +652,14 @@
      "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/andika/Andika-BoldItalic.ttf"
     }
    ],
+   "infos": {
+    "designer": "SIL International",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2011-08-10",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/andika"
+   },
+   "lien": "https://fonts.google.com/specimen/Andika",
    "_ligne": "Andika ; 5.2_Sans_Humanistes"
   },
   {
@@ -590,6 +694,14 @@
      "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/cantarell/Cantarell-BoldItalic.ttf"
     }
    ],
+   "infos": {
+    "designer": "Dave Crossland",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2010-05-10",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/cantarell"
+   },
+   "lien": "https://fonts.google.com/specimen/Cantarell",
    "_ligne": "Cantarell ; 5.2_Sans_Humanistes"
   },
   {
@@ -628,6 +740,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Octavio Pardo",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2023-06-30",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/rem"
+   },
+   "lien": "https://fonts.google.com/specimen/REM",
    "_ligne": "REM Sans ; 5.2_Sans_Humanistes ; dossier=ofl/rem"
   },
   {
@@ -666,6 +786,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "René Bieder",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2024-08-14",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/suse"
+   },
+   "lien": "https://fonts.google.com/specimen/SUSE",
    "_ligne": "SUSE ; 5.2_Sans_Humanistes"
   },
   {
@@ -704,6 +832,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Christian Thalmann",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2023-03-16",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/ysabeau"
+   },
+   "lien": "https://fonts.google.com/specimen/Ysabeau",
    "_ligne": "Ysabeau ; 5.2_Sans_Humanistes"
   },
   {
@@ -742,6 +878,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Juan Pablo del Peral, HT Fonts",
+    "licence": "OFL",
+    "categorie_google": "SERIF",
+    "ajout_google": "2011-12-19",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/alegreya"
+   },
+   "lien": "https://fonts.google.com/specimen/Alegreya",
    "_ligne": "Alegreya ; 3.1_Sér_Humanes"
   },
   {
@@ -770,6 +914,14 @@
      "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/bonanova/BonaNova-Italic.ttf"
     }
    ],
+   "infos": {
+    "designer": "Capitalics, Mateusz Machalski, Andrzej Heidrich",
+    "licence": "OFL",
+    "categorie_google": "SERIF",
+    "ajout_google": "2021-04-13",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/bonanova"
+   },
+   "lien": "https://fonts.google.com/specimen/Bona+Nova",
    "_ligne": "Bona Nova ; 3.1_Sér_Humanes"
   },
   {
@@ -808,6 +960,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Mercedes Jáuregui, Omnibus-Type",
+    "licence": "OFL",
+    "categorie_google": "SERIF",
+    "ajout_google": "2023-01-19",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/labrada"
+   },
+   "lien": "https://fonts.google.com/specimen/Labrada",
    "_ligne": "Labrada ; 3.1_Sér_Humanes"
   },
   {
@@ -858,6 +1018,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Juan Pablo del Peral, HT Fonts",
+    "licence": "OFL",
+    "categorie_google": "SERIF",
+    "ajout_google": "2020-08-27",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/piazzolla"
+   },
+   "lien": "https://fonts.google.com/specimen/Piazzolla",
    "_ligne": "Piazzolla ; 3.1_Sér_Humanes"
   },
   {
@@ -880,6 +1048,14 @@
      "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/rosarivo/Rosarivo-Italic.ttf"
     }
    ],
+   "infos": {
+    "designer": "Pablo Ugerman",
+    "licence": "OFL",
+    "categorie_google": "SERIF",
+    "ajout_google": "2012-03-29",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/rosarivo"
+   },
+   "lien": "https://fonts.google.com/specimen/Rosarivo",
    "_ligne": "Rosarivo ; 3.1_Sér_Humanes"
   },
   {
@@ -914,6 +1090,14 @@
      "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/simonetta/Simonetta-BlackItalic.ttf"
     }
    ],
+   "infos": {
+    "designer": "Brownfox",
+    "licence": "OFL",
+    "categorie_google": "DISPLAY",
+    "ajout_google": "2012-04-04",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/simonetta"
+   },
+   "lien": "https://fonts.google.com/specimen/Simonetta",
    "_ligne": "Simonetta ; 3.1_Sér_Humanes"
   },
   {
@@ -942,6 +1126,14 @@
      "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/cardo/Cardo-Italic.ttf"
     }
    ],
+   "infos": {
+    "designer": "David Perry",
+    "licence": "OFL",
+    "categorie_google": "SERIF",
+    "ajout_google": "2011-09-07",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/cardo"
+   },
+   "lien": "https://fonts.google.com/specimen/Cardo",
    "_ligne": "Cardo ; 3.2_Sér_Garaldes"
   },
   {
@@ -980,6 +1172,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Pablo Impallari",
+    "licence": "OFL",
+    "categorie_google": "SERIF",
+    "ajout_google": "2020-06-10",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/librecaslontext"
+   },
+   "lien": "https://fonts.google.com/specimen/Libre+Caslon+Text",
    "_ligne": "Libre Caslon Text ; 3.2_Sér_Garaldes"
   },
   {
@@ -1018,6 +1218,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "David Sargent",
+    "licence": "OFL",
+    "categorie_google": "SERIF",
+    "ajout_google": "2024-03-07",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/platypi"
+   },
+   "lien": "https://fonts.google.com/specimen/Platypi",
    "_ligne": "Platypi ; 3.2_Sér_Garaldes"
   },
   {
@@ -1056,6 +1264,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Omnibus-Type",
+    "licence": "OFL",
+    "categorie_google": "SERIF",
+    "ajout_google": "2016-12-03",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/faustina"
+   },
+   "lien": "https://fonts.google.com/specimen/Faustina",
    "_ligne": "Faustina ; 3.3_Sér_Réales"
   },
   {
@@ -1094,6 +1310,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Omnibus-Type",
+    "licence": "OFL",
+    "categorie_google": "SERIF",
+    "ajout_google": "2016-12-03",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/manuale"
+   },
+   "lien": "https://fonts.google.com/specimen/Manuale",
    "_ligne": "Manuale ; 3.3_Sér_Réales"
   },
   {
@@ -1132,6 +1356,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Tiro Typeworks, Ross Mills, John Hudson, Paul Hanslow",
+    "licence": "OFL",
+    "categorie_google": "SERIF",
+    "ajout_google": "2021-04-15",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/stixtwotext"
+   },
+   "lien": "https://fonts.google.com/specimen/STIX+Two+Text",
    "_ligne": "STIX Two Text ; 3.3_Sér_Réales"
   },
   {
@@ -1170,6 +1402,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Jörg Drees",
+    "licence": "OFL",
+    "categorie_google": "SERIF",
+    "ajout_google": "2024-06-05",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/wittgenstein"
+   },
+   "lien": "https://fonts.google.com/specimen/Wittgenstein",
    "_ligne": "Wittgenstein ; 3.3_Sér_Réales"
   },
   {
@@ -1220,6 +1460,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Owen Earl",
+    "licence": "OFL",
+    "categorie_google": "SERIF",
+    "ajout_google": "2020-11-25",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/bodonimoda"
+   },
+   "lien": "https://fonts.google.com/specimen/Bodoni+Moda",
    "_ligne": "Bodoni Moda ; 3.4_Sér_Didones"
   },
   {
@@ -1258,6 +1506,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Pablo Impallari, Rodrigo Fuenzalida",
+    "licence": "OFL",
+    "categorie_google": "SERIF",
+    "ajout_google": "2022-04-13",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/librebodoni"
+   },
+   "lien": "https://fonts.google.com/specimen/Libre+Bodoni",
    "_ligne": "Libre Bodoni ; 3.4_Sér_Didones"
   },
   {
@@ -1320,6 +1576,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Claus Eggers Sørensen",
+    "licence": "OFL",
+    "categorie_google": "DISPLAY",
+    "ajout_google": "2023-04-13",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/playfair"
+   },
+   "lien": "https://fonts.google.com/specimen/Playfair",
    "_ligne": "Playfair ; 3.4_Sér_Didones"
   },
   {
@@ -1354,6 +1618,14 @@
      "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/unna/Unna-BoldItalic.ttf"
     }
    ],
+   "infos": {
+    "designer": "Omnibus-Type",
+    "licence": "OFL",
+    "categorie_google": "SERIF",
+    "ajout_google": "2011-07-20",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/unna"
+   },
+   "lien": "https://fonts.google.com/specimen/Unna",
    "_ligne": "Unna ; 3.4_Sér_Didones"
   },
   {
@@ -1392,6 +1664,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "HT Fonts, Carolina Giovagnoli",
+    "licence": "OFL",
+    "categorie_google": "SERIF",
+    "ajout_google": "2021-05-19",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/andadapro"
+   },
+   "lien": "https://fonts.google.com/specimen/Andada+Pro",
    "_ligne": "Andada Pro ; 4.1_Slab_Mécanes"
   },
   {
@@ -1430,6 +1710,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Niklas Ekholm, Lari Mörö",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2026-07-29",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/valleysans"
+   },
+   "lien": "https://fonts.google.com/specimen/Valley+Sans",
    "_ligne": "Valley Sans ; 5.2_Sans_Humanistes"
   },
   {
@@ -1460,6 +1748,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "René Bieder",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2026-04-01",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/strichpunktsans"
+   },
+   "lien": "https://fonts.google.com/specimen/Strichpunkt+Sans",
    "_ligne": "Strichpunkt Sans ; 5.1_Sans_Grotesques"
   },
   {
@@ -1490,6 +1786,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Alistair McCready",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2025-03-06",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/specialgothic"
+   },
+   "lien": "https://fonts.google.com/specimen/Special+Gothic",
    "_ligne": "Special Gothic ; 5.1_Sans_Grotesques"
   },
   {
@@ -1506,6 +1810,14 @@
      "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/liter/Liter-Regular.ttf"
     }
    ],
+   "infos": {
+    "designer": "Anton Skugarov, Alexandr Ivanin",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2025-01-09",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/liter"
+   },
+   "lien": "https://fonts.google.com/specimen/Liter",
    "_ligne": "Liter ; 5.3_Sans_Géométriques"
   },
   {
@@ -1530,6 +1842,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Dmitry Grenev",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2026-04-24",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/akt"
+   },
+   "lien": "https://fonts.google.com/specimen/Akt",
    "_ligne": "Akt ; 5.1_Sans_Grotesques"
   },
   {
@@ -1554,6 +1874,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Local Remote, Weizhong Zhang",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2025-07-23",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/tasaorbiter"
+   },
+   "lien": "https://fonts.google.com/specimen/TASA+Orbiter",
    "_ligne": "TASA Orbiter ; 5.3_Sans_Géométriques"
   },
   {
@@ -1578,6 +1906,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Local Remote, Weizhong Zhang",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2025-07-23",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/tasaexplorer"
+   },
+   "lien": "https://fonts.google.com/specimen/TASA+Explorer",
    "_ligne": "TASA Explorer ; 5.3_Sans_Géométriques"
   },
   {
@@ -1616,6 +1952,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Amarachi Nwauwa, Gida Type Studio",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2025-10-17",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/elmssans"
+   },
+   "lien": "https://fonts.google.com/specimen/Elms+Sans",
    "_ligne": "Elms Sans ; 5.3_Sans_Géométriques"
   },
   {
@@ -1654,6 +1998,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Thanos Poulakidas",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2025-11-14",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/geom"
+   },
+   "lien": "https://fonts.google.com/specimen/Geom",
    "_ligne": "Geom ; 5.3_Sans_Géométriques"
   },
   {
@@ -1692,6 +2044,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Element Type, Doğukan Karapınar, İbrahim Kaçtıoğlu",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2024-10-03",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/hostgrotesk"
+   },
+   "lien": "https://fonts.google.com/specimen/Host+Grotesk",
    "_ligne": "Host Grotesk ; 5.3_Sans_Géométriques"
   },
   {
@@ -1722,6 +2082,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Studio DRAMA",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2025-06-30",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/mozillaheadline"
+   },
+   "lien": "https://fonts.google.com/specimen/Mozilla+Headline",
    "_ligne": "Mozilla Headline ; 5.2_Sans_Humanistes"
   },
   {
@@ -1746,6 +2114,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Studio DRAMA",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2025-06-30",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/mozillatext"
+   },
+   "lien": "https://fonts.google.com/specimen/Mozilla+Text",
    "_ligne": "Mozilla Text ; 5.2_Sans_Humanistes"
   },
   {
@@ -1770,6 +2146,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Type Associates",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2025-09-12",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/momotrustsans"
+   },
+   "lien": "https://fonts.google.com/specimen/Momo+Trust+Sans",
    "_ligne": "Momo Trust Sans ; 5.2_Sans_Humanistes"
   },
   {
@@ -1808,6 +2192,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Bloom Type Foundry, Baptiste Guesnon",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2025-06-06",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/vendsans"
+   },
+   "lien": "https://fonts.google.com/specimen/Vend+Sans",
    "_ligne": "Vend Sans ; 5.2_Sans_Humanistes"
   },
   {
@@ -1846,6 +2238,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Ishtār van Looy",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2025-11-20",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/amarna"
+   },
+   "lien": "https://fonts.google.com/specimen/Amarna",
    "_ligne": "Amarna ; 5.2_Sans_Humanistes"
   },
   {
@@ -1862,6 +2262,14 @@
      "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/boldonse/Boldonse-Regular.ttf"
     }
    ],
+   "infos": {
+    "designer": "Universitype",
+    "licence": "OFL",
+    "categorie_google": "DISPLAY",
+    "ajout_google": "2025-02-19",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/boldonse"
+   },
+   "lien": "https://fonts.google.com/specimen/Boldonse",
    "_ligne": "Boldonse ; 6_Exp ; sans"
   },
   {
@@ -1886,6 +2294,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Kanon Foundry, Alexander Örn, Tor Weibull, Hedvig",
+    "licence": "OFL",
+    "categorie_google": "SERIF",
+    "ajout_google": "2023-10-24",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/hedviglettersserif"
+   },
+   "lien": "https://fonts.google.com/specimen/Hedvig+Letters+Serif",
    "_ligne": "Hedvig Letters Serif ; 3.2_Sér_Garaldes"
   },
   {
@@ -1902,6 +2318,14 @@
      "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/hedvigletterssans/HedvigLettersSans-Regular.ttf"
     }
    ],
+   "infos": {
+    "designer": "Kanon Foundry, Alexander Örn, Tor Weibull, Hedvig",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2023-10-24",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/hedvigletterssans"
+   },
+   "lien": "https://fonts.google.com/specimen/Hedvig+Letters+Sans",
    "_ligne": "Hedvig Letters Sans ; 5.1_Sans_Grotesques"
   },
   {
@@ -1952,6 +2376,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Tobias Bjerrome Ahlin, GitHub, Degarism Studio, Sebastian Carewe",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2024-06-28",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/monasans"
+   },
+   "lien": "https://fonts.google.com/specimen/Mona+Sans",
    "_ligne": "Mona Sans ; 5.1_Sans_Grotesques"
   },
   {
@@ -2002,6 +2434,14 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Tobias Bjerrome Ahlin, GitHub, Degarism Studio, Sebastian Carewe",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2024-10-04",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/hubotsans"
+   },
+   "lien": "https://fonts.google.com/specimen/Hubot+Sans",
    "_ligne": "Hubot Sans ; 5.3_Sans_Géométriques"
   },
   {
@@ -2018,6 +2458,14 @@
      "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/facultyglyphic/FacultyGlyphic-Regular.ttf"
     }
    ],
+   "infos": {
+    "designer": "Koto Studio",
+    "licence": "OFL",
+    "categorie_google": "SANS_SERIF",
+    "ajout_google": "2024-10-17",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/facultyglyphic"
+   },
+   "lien": "https://fonts.google.com/specimen/Faculty+Glyphic",
    "texte": true,
    "_ligne": "Faculty Glyphic ; 1_Inc ; texte=oui"
   },
@@ -2069,6 +2517,17 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Owen Earl",
+    "fabricant": "indestructible type*",
+    "version": "Version 4.000",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+    "licence_url": "https://scripts.sil.org/OFL",
+    "site": "https://indestructibletype.com/Home.html",
+    "site_designer": "https://ewonrael.github.io",
+    "glyphes": 767
+   },
+   "lien": "https://github.com/indestructible-type/Besley",
    "_ligne": "Besley ; 4.1_Slab_Mécanes ; github=https://github.com/indestructible-type/Besley/tree/master/fonts/variable"
   },
   {
@@ -2139,6 +2598,14 @@
      "fichier": "https://raw.githubusercontent.com/google/fonts/main/ofl/zillaslab/ZillaSlab-BoldItalic.ttf"
     }
    ],
+   "infos": {
+    "designer": "Typotheque",
+    "licence": "OFL",
+    "categorie_google": "SERIF",
+    "ajout_google": "2017-06-28",
+    "fichiers": "https://github.com/google/fonts/tree/main/ofl/zillaslab"
+   },
+   "lien": "https://fonts.google.com/specimen/Zilla+Slab",
    "_ligne": "Zilla Slab ; 4.1_Slab_Mécanes"
   },
   {
@@ -2177,6 +2644,18 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Botio Nikoltchev, Ani Petrova",
+    "fabricant": "lettersoup",
+    "version": "Version 4.101",
+    "copyright": "Copyright 2019 The Sofia Sans Project Authors (https://github.com/lettersoup/Sofia-Sans)",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+    "licence_url": "https://scripts.sil.org/OFL",
+    "site": "http://lettersoup.de",
+    "site_designer": "http://lettersoup.de",
+    "glyphes": 934
+   },
+   "lien": "https://github.com/lettersoup/Sofia-Sans",
    "_ligne": "Sofia Sans ; 5.1_Sans_Grotesques ; github=https://github.com/lettersoup/Sofia-Sans/tree/master/fonts/variable/Normal"
   },
   {
@@ -2215,6 +2694,18 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Kristian Moeller",
+    "fabricant": "Dicotype",
+    "version": "Version 1.100",
+    "copyright": "Copyright 2023 The Afacad Project Authors (https://github.com/Dicotype/Afacade)",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+    "licence_url": "https://openfontlicense.org",
+    "site": "https://www.dicotype.com",
+    "site_designer": "https://www.ktkm.se",
+    "glyphes": 840
+   },
+   "lien": "https://github.com/Dicotype/Afacad",
    "_ligne": "Afacad ; 5.3_Sans_Géométriques ; github=https://github.com/Dicotype/Afacad/tree/main/fonts/Afacad/variable"
   },
   {
@@ -2253,6 +2744,18 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "NORD ID, Kristian Moeller",
+    "fabricant": "Dicotype",
+    "version": "Version 1.001",
+    "copyright": "Copyright 2025 The Funnel Project Authors (https://github.com/Dicotype/Funnel)",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+    "licence_url": "https://openfontlicense.org",
+    "site": "https://www.dicotype.com",
+    "site_designer": "https://www.ktkm.se",
+    "glyphes": 394
+   },
+   "lien": "https://github.com/Dicotype/Funnel",
    "_ligne": "Funnel Sans ; 5.1_Sans_Grotesques ; github=https://github.com/Dicotype/Funnel/tree/main/fonts/Funnel_Sans/variable"
   },
   {
@@ -2277,6 +2780,18 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "NORD ID, Kristian Moeller",
+    "fabricant": "Dicotype",
+    "version": "Version 1.001",
+    "copyright": "Copyright 2025 The Funnel Project Authors (https://github.com/Dicotype/Funnel)",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+    "licence_url": "https://openfontlicense.org",
+    "site": "https://www.dicotype.com",
+    "site_designer": "https://www.ktkm.se",
+    "glyphes": 394
+   },
+   "lien": "https://github.com/Dicotype/Funnel",
    "_ligne": "Funnel Display ; 5.1_Sans_Grotesques ; github=https://github.com/Dicotype/Funnel/tree/main/fonts/Funnel_Display/variable"
   },
   {
@@ -2315,6 +2830,18 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Basement.studio, Andrés Briganti, Mateo Zaragoza",
+    "fabricant": "Basement.studio, Vercel, Andrés Briganti, Guido Ferreyra, Mateo Zaragoza",
+    "version": "Version 1.800",
+    "copyright": "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font)",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+    "licence_url": "https://openfontlicense.org",
+    "site": "https://basement.studio/",
+    "site_designer": "https://basement.studio/",
+    "glyphes": 975
+   },
+   "lien": "https://github.com/vercel/geist-font",
    "_ligne": "Geist ; 5.1_Sans_Grotesques ; github=https://github.com/vercel/geist-font/tree/main/fonts/Geist/variable"
   },
   {
@@ -2353,6 +2880,18 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Basement.studio, Andrés Briganti, Mateo Zaragoza",
+    "fabricant": "Basement.studio, Vercel, Andrés Briganti, Guido Ferreyra, Mateo Zaragoza",
+    "version": "Version 1.700",
+    "copyright": "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+    "licence_url": "https://openfontlicense.org",
+    "site": "https://basement.studio/",
+    "site_designer": "https://basement.studio/",
+    "glyphes": 1148
+   },
+   "lien": "https://github.com/vercel/geist-font",
    "_ligne": "Geist Mono ; 5.1_Sans_Grotesques ; mono ; github=https://github.com/vercel/geist-font/tree/main/fonts/GeistMono/variable"
   },
   {
@@ -2387,6 +2926,8 @@
      "fichier": "https://raw.githubusercontent.com/vercel/geist-font/main/fonts/GeistSerif/webfonts/GeistSerif-Triangle.woff2"
     }
    ],
+   "infos": {},
+   "lien": "https://github.com/vercel/geist-font",
    "_ligne": "Geist Serif ; 3.3_Sér_Réales ; github=https://github.com/vercel/geist-font/tree/main/fonts/GeistSerif/webfonts ; fichiers=^GeistSerif-"
   },
   {
@@ -2411,6 +2952,18 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Andrés Briganti",
+    "fabricant": "Vercel, Andrés Briganti, Guido Ferreyra",
+    "version": "Version 1.000",
+    "copyright": "Copyright 2026 The Geist Project Authors (https://github.com/vercel/geist-font)",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+    "licence_url": "https://openfontlicense.org",
+    "site": "https://www.briganti.works/",
+    "site_designer": "https://www.briganti.works/",
+    "glyphes": 481
+   },
+   "lien": "https://github.com/vercel/geist-font",
    "_ligne": "Geist Pixel ; 6_Exp ; github=https://github.com/vercel/geist-font/tree/main/fonts/GeistPixel/variable"
   },
   {
@@ -2457,6 +3010,8 @@
      "fichier": "https://raw.githubusercontent.com/coursweb/faune-font/main/Webfonts/Webfonts/woff2/Faune-Display_Bold_Italic.woff2"
     }
    ],
+   "infos": {},
+   "lien": "https://github.com/coursweb/faune-font",
    "_ligne": "Faune ; 5.2_Sans_Humanistes ; github=https://github.com/coursweb/faune-font/tree/main/Webfonts/Webfonts/woff2"
   },
   {
@@ -2493,6 +3048,18 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Mathieu Triay",
+    "fabricant": "Atelier Triay",
+    "version": "Version 1.001;gftools[0.9.33.dev8+g029e19f]",
+    "copyright": "Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+    "licence_url": "https://scripts.sil.org/OFL",
+    "site": "https://www.readvisions.com/",
+    "site_designer": "https://www.mathieutriay.com/",
+    "glyphes": 597
+   },
+   "lien": "https://github.com/ateliertriay/bricolage",
    "_ligne": "Bricolage Grotesque ; 5.1_Sans_Grotesques ; github=https://github.com/ateliertriay/bricolage/tree/main/fonts/variable"
   },
   {
@@ -2523,6 +3090,18 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Roman Shamin",
+    "fabricant": "Evil Martians",
+    "version": "Version 1.000",
+    "copyright": "Copyright 2020 The Martian Mono Project Authors (https://github.com/evilmartians/mono)",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://scripts.sil.org/OFL",
+    "licence_url": "https://scripts.sil.org/OFL",
+    "site": "https://evilmartians.com",
+    "site_designer": "https://twitter.com/romanshamin_en",
+    "glyphes": 567
+   },
+   "lien": "https://github.com/evilmartians/mono",
    "_ligne": "Martian Mono ; 5.3_Sans_Géométriques ; mono ; github=https://github.com/evilmartians/mono/tree/main/fonts/variable"
   },
   {
@@ -2553,6 +3132,18 @@
      ]
     }
    ],
+   "infos": {
+    "designer": "Roman Shamin",
+    "fabricant": "Evil Martians",
+    "version": "Version 1.100",
+    "copyright": "Copyright 2020 The Martian Grotesk Project Authors (https://github.com/evilmartians/grotesk)",
+    "licence": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+    "licence_url": "https://openfontlicense.org",
+    "site": "https://evilmartians.com",
+    "site_designer": "https://twitter.com/romanshamin_en",
+    "glyphes": 733
+   },
+   "lien": "https://github.com/evilmartians/grotesk",
    "_ligne": "Martian Grotesk ; 5.3_Sans_Géométriques ; github=https://github.com/evilmartians/grotesk/tree/main/fonts/variable"
   },
   {
@@ -2587,6 +3178,8 @@
      "fichier": "https://raw.githubusercontent.com/rubjo/victor-mono/master/dist/woff2/VictorMono-BoldItalic.woff2"
     }
    ],
+   "infos": {},
+   "lien": "https://github.com/rubjo/victor-mono",
    "_ligne": "Victor Mono ; 5.1_Sans_Grotesques ; mono ; github=https://github.com/rubjo/victor-mono/tree/master/dist/woff2"
   },
   {
@@ -2627,6 +3220,17 @@
      "fichier": "https://raw.githubusercontent.com/collletttivo/apfel-grotezk/main/fonts/ApfelGrotezk-Satt.woff2"
     }
    ],
+   "infos": {
+    "designer": "Luigi Gorlero",
+    "fabricant": "© 2023, Luigi Gorlero & Collletttivo",
+    "version": "Version 2.000;Glyphs 3.2 (3217)",
+    "copyright": "SIL Open Font License",
+    "licence_url": "https://scripts.sil.org/OFL",
+    "site": "https://collletttivo.it",
+    "site_designer": "https://www.luigigorlero.com",
+    "glyphes": 346
+   },
+   "lien": "https://github.com/collletttivo/apfel-grotezk",
    "_ligne": "Apfel Grotezk ; 5.1_Sans_Grotesques ; github=https://github.com/collletttivo/apfel-grotezk/tree/main/fonts"
   },
   {
@@ -2661,6 +3265,17 @@
      "fichier": "https://raw.githubusercontent.com/collletttivo/ortica/main/fonts/OrticaLinear-Bold.woff2"
     }
    ],
+   "infos": {
+    "designer": "Benedetta Bovani",
+    "fabricant": "Collletttivo",
+    "version": "Version 2.000;Glyphs 3.2 (3217)",
+    "copyright": "© 2021, Benedetta Bovani & Colllettivo",
+    "licence": "SIL Open Font License",
+    "licence_url": "https://scripts.sil.org/OFL_web",
+    "site": "https://www.collletttivo.it",
+    "glyphes": 389
+   },
+   "lien": "https://github.com/collletttivo/ortica",
    "_ligne": "Ortica ; 3.2_Sér_Garaldes ; github=https://github.com/collletttivo/ortica/tree/main/fonts"
   },
   {
@@ -2707,6 +3322,17 @@
      "fichier": "https://raw.githubusercontent.com/collletttivo/ronzino/main/fonts/Ronzino-BoldOblique.woff2"
     }
    ],
+   "infos": {
+    "designer": "Nunzio Mazzaferro",
+    "fabricant": "Collletttivo",
+    "version": "Version 1.000;Glyphs 3.3 (3337)",
+    "licence": "SIL OpenFont License",
+    "licence_url": "https://scripts.sil.org/OFL_web",
+    "site": "https://collletttivo.it",
+    "site_designer": "https://www.luigigorlero.com",
+    "glyphes": 694
+   },
+   "lien": "https://github.com/collletttivo/ronzino",
    "_ligne": "Ronzino ; 5.1_Sans_Grotesques ; github=https://github.com/collletttivo/ronzino/tree/main/fonts"
   },
   {
@@ -2761,6 +3387,16 @@
      "fichier": "https://raw.githubusercontent.com/collletttivo/aujournuit/main/fonts/Aujournuit-Wide.woff2"
     }
    ],
+   "infos": {
+    "fabricant": "Collletttivo",
+    "version": "Version 1.006;Glyphs 3.4.1 (3436)",
+    "copyright": "© 2024, Teo Gaudet and Collletttivo",
+    "licence": "SIL OpenFont License",
+    "licence_url": "https://scripts.sil.org/OFL_web",
+    "site": "https://www.collletttivo.it",
+    "glyphes": 418
+   },
+   "lien": "https://github.com/collletttivo/aujournuit",
    "_ligne": "Aujournuit ; 3.2_Sér_Garaldes ; github=https://github.com/collletttivo/aujournuit/tree/main/fonts"
   },
   {
@@ -2809,6 +3445,8 @@
      ]
     }
    ],
+   "infos": {},
+   "lien": "https://github.com/arrowtype/recursive",
    "_ligne": "Recursive ; 5.1_Sans_Grotesques ; github=https://github.com/arrowtype/recursive/blob/main/fonts/ArrowType-Recursive-1.085/Recursive_Web/woff2_variable/Recursive_VF_1.085--subset-GF_latin_basic.woff2 ; axes=https://github.com/arrowtype/recursive/blob/main/fonts/ArrowType-Recursive-1.085/Recursive_Desktop/Recursive_VF_1.085.ttf"
   },
   {
@@ -2927,7 +3565,9 @@
      "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka@latest/latin-900-italic.woff2"
     }
    ],
-   "_ligne": "Iosevka ; 5.1_Sans_Grotesques ; mono ; fontsource=iosevka"
+   "infos": {},
+   "lien": "https://typeof.net/Iosevka/",
+   "_ligne": "Iosevka ; 5.1_Sans_Grotesques ; mono ; fontsource=iosevka ; lien=https://typeof.net/Iosevka/"
   },
   {
    "nom": "Iosevka Slab",
@@ -3163,6 +3803,8 @@
      "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-aile@latest/latin-900-italic.woff2"
     }
    ],
+   "infos": {},
+   "lien": "https://fontsource.org/fonts/iosevka-aile",
    "_ligne": "Iosevka Aile ; 5.1_Sans_Grotesques ; fontsource=iosevka-aile"
   },
   {
@@ -3281,7 +3923,284 @@
      "fichier": "https://cdn.jsdelivr.net/fontsource/fonts/iosevka-etoile@latest/latin-900-italic.woff2"
     }
    ],
+   "infos": {},
+   "lien": "https://fontsource.org/fonts/iosevka-etoile",
    "_ligne": "Iosevka Etoile ; 4.1_Slab_Mécanes ; fontsource=iosevka-etoile"
+  },
+  {
+   "nom": "Lil Grotesk",
+   "classement": "5.1_Sans_Grotesques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Thin",
+     "poids": 100,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/LilGrotesk/master/fonts/webfonts/LilGrotesk-Thin.woff2"
+    },
+    {
+     "nom": "Extra Light",
+     "poids": 200,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/LilGrotesk/master/fonts/webfonts/LilGrotesk-ExtraLight.woff2"
+    },
+    {
+     "nom": "Light",
+     "poids": 300,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/LilGrotesk/master/fonts/webfonts/LilGrotesk-Light.woff2"
+    },
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/LilGrotesk/master/fonts/webfonts/LilGrotesk-Regular.woff2"
+    },
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/LilGrotesk/master/fonts/webfonts/LilGrotesk%5Bwght%5D.woff2",
+     "axes": []
+    },
+    {
+     "nom": "Medium",
+     "poids": 500,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/LilGrotesk/master/fonts/webfonts/LilGrotesk-Medium.woff2"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/LilGrotesk/master/fonts/webfonts/LilGrotesk-Bold.woff2"
+    },
+    {
+     "nom": "Black",
+     "poids": 900,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/LilGrotesk/master/fonts/webfonts/LilGrotesk-Black.woff2"
+    },
+    {
+     "nom": "Heavy",
+     "poids": 900,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/LilGrotesk/master/fonts/webfonts/LilGrotesk-Heavy.woff2"
+    }
+   ],
+   "infos": {},
+   "lien": "https://github.com/noirblancrouge/LilGrotesk",
+   "_ligne": "Lil Grotesk ; 5.1_Sans_Grotesques ; github=https://github.com/noirblancrouge/LilGrotesk/tree/master/fonts/webfonts"
+  },
+  {
+   "nom": "LibertineSuper",
+   "classement": null,
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Thin",
+     "poids": 100,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/LibertineSuper/master/fonts/webfonts/LibertineSuper-Thin.woff2"
+    },
+    {
+     "nom": "Light",
+     "poids": 300,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/LibertineSuper/master/fonts/webfonts/LibertineSuper-Light.woff2"
+    },
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/LibertineSuper/master/fonts/webfonts/LibertineSuper-Regular.woff2"
+    },
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/LibertineSuper/master/fonts/webfonts/Libertine-Super%5Bwght%5D.woff2",
+     "axes": []
+    },
+    {
+     "nom": "Medium",
+     "poids": 500,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/LibertineSuper/master/fonts/webfonts/LibertineSuper-Medium.woff2"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/LibertineSuper/master/fonts/webfonts/LibertineSuper-Bold.woff2"
+    },
+    {
+     "nom": "Black",
+     "poids": 900,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/LibertineSuper/master/fonts/webfonts/LibertineSuper-Black.woff2"
+    }
+   ],
+   "infos": {},
+   "lien": "https://github.com/noirblancrouge/LibertineSuper",
+   "_ligne": "LibertineSuper ; sans ; github=https://github.com/noirblancrouge/LibertineSuper/tree/master/fonts/webfonts"
+  },
+  {
+   "nom": "Panamera",
+   "classement": "5.1_Sans_Grotesques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Thin",
+     "poids": 100,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/Panamera/master/fonts/webfonts/Panamera-Thin.woff2"
+    },
+    {
+     "nom": "Light",
+     "poids": 300,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/Panamera/master/fonts/webfonts/Panamera-Light.woff2"
+    },
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/Panamera/master/fonts/webfonts/Panamera-Regular.woff2"
+    },
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/Panamera/master/fonts/webfonts/Panamera%5Bwght%5D.woff2",
+     "axes": []
+    },
+    {
+     "nom": "Medium",
+     "poids": 500,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/Panamera/master/fonts/webfonts/Panamera-Medium.woff2"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/Panamera/master/fonts/webfonts/Panamera-Bold.woff2"
+    },
+    {
+     "nom": "Black",
+     "poids": 900,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/Panamera/master/fonts/webfonts/Panamera-Black.woff2"
+    }
+   ],
+   "infos": {},
+   "lien": "https://github.com/noirblancrouge/Panamera",
+   "_ligne": "Panamera ; 5.1_Sans_Grotesques ; github=https://github.com/noirblancrouge/Panamera/tree/master/fonts/webfonts"
+  },
+  {
+   "nom": "Formera",
+   "classement": "5.1_Sans_Grotesques",
+   "empattement": "sans",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Light",
+     "poids": 300,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/Formera/master/fonts/webfonts/Formera-Light.woff2"
+    },
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/Formera/master/fonts/webfonts/Formera-Regular.woff2"
+    }
+   ],
+   "infos": {},
+   "lien": "https://github.com/noirblancrouge/Formera",
+   "_ligne": "Formera ; 5.1_Sans_Grotesques ; github=https://github.com/noirblancrouge/Formera/tree/master/fonts/webfonts"
+  },
+  {
+   "nom": "Young Serif",
+   "classement": "3.2_Sér_Garaldes",
+   "empattement": "serif",
+   "licence": "Lib",
+   "mono": false,
+   "styles": [
+    {
+     "nom": "Light",
+     "poids": 300,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/YoungSerif/master/fonts/webfonts/YoungSerif-Light.woff2"
+    },
+    {
+     "nom": "Regular",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/YoungSerif/master/fonts/webfonts/YoungSerif-Regular.woff2"
+    },
+    {
+     "nom": "Variable",
+     "poids": 400,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/YoungSerif/master/fonts/webfonts/Young-Serif%5Bwght%5D.woff2",
+     "axes": []
+    },
+    {
+     "nom": "Medium",
+     "poids": 500,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/YoungSerif/master/fonts/webfonts/YoungSerif-Medium.woff2"
+    },
+    {
+     "nom": "Bold",
+     "poids": 700,
+     "italique": false,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/YoungSerif/master/fonts/webfonts/YoungSerif-Bold.woff2"
+    },
+    {
+     "nom": "Light Italic",
+     "poids": 300,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/YoungSerif/master/fonts/webfonts/YoungSerif-LightItalic.woff2"
+    },
+    {
+     "nom": "Regular Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/YoungSerif/master/fonts/webfonts/YoungSerif-RegularItalic.woff2"
+    },
+    {
+     "nom": "Variable Italic",
+     "poids": 400,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/YoungSerif/master/fonts/webfonts/Young-Serif-Italic%5Bwght%5D.woff2",
+     "axes": []
+    },
+    {
+     "nom": "Medium Italic",
+     "poids": 500,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/YoungSerif/master/fonts/webfonts/YoungSerif-MediumItalic.woff2"
+    },
+    {
+     "nom": "Bold Italic",
+     "poids": 700,
+     "italique": true,
+     "fichier": "https://raw.githubusercontent.com/noirblancrouge/YoungSerif/master/fonts/webfonts/YoungSerif-BoldItalic.woff2"
+    }
+   ],
+   "infos": {},
+   "lien": "https://github.com/noirblancrouge/YoungSerif",
+   "_ligne": "Young Serif ; 3.2_Sér_Garaldes ; github=https://github.com/noirblancrouge/YoungSerif/tree/master/fonts/webfonts"
   },
   {
    "nom": "Basteleur",
@@ -3303,6 +4222,8 @@
      "fichier": "fonts/Basteleur/fonts/webfonts/Basteleur-Bold.woff2"
     }
    ],
+   "infos": {},
+   "lien": "https://github.com/coursweb/fontes-libres/tree/main/fonts/Basteleur",
    "_ligne": "Basteleur ; 6_Exp"
   },
   {
@@ -3349,6 +4270,8 @@
      "fichier": "fonts/Compagnon/fonts/webfonts/Compagnon-Italic.woff2"
     }
    ],
+   "infos": {},
+   "lien": "https://github.com/coursweb/fontes-libres/tree/main/fonts/Compagnon",
    "_ligne": "Compagnon ; sans ; 5.1_Sans_Grotesques ; mono"
   },
   {
@@ -3383,6 +4306,8 @@
      "fichier": "fonts/Millimetre/fonts/webfonts/Extrablack/Millimetre-Extrablack_web.woff2"
     }
    ],
+   "infos": {},
+   "lien": "https://github.com/coursweb/fontes-libres/tree/main/fonts/Millimetre",
    "_ligne": "Millimetre ; 5.3_Sans_Géométriques"
   }
  ]
